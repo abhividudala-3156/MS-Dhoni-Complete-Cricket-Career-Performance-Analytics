@@ -383,18 +383,10 @@ The project includes tests for pipeline components using mocked API responses an
 
 Tests do not require a live API key or a running PostgreSQL server unless a particular integration test explicitly requires them.
 
-## 14. Academic Marking Alignment
 
-The project is designed to address the three main components of the ETL assignment.
 
-| Assessment component | Marks | Implementation |
-|---|---:|---|
-| Data Extraction | 3 | API integration, raw JSON storage, Cricsheet downloads, error handling |
-| Data Transformation | 7 | Data cleaning, duplicate handling, missing-value handling, validation, calculations, processed CSV files |
-| PostgreSQL and SQL | 5 | Relational database, table relationships, JOIN, GROUP BY, aggregates, CTEs, window functions |
-| **Total** | **15** | **Complete ETL implementation** |
 
-### Extraction – 3 Marks
+### Extraction
 
 - REST API integration.
 - Career statistics extraction.
@@ -403,8 +395,7 @@ The project is designed to address the three main components of the ETL assignme
 - Request timeout and error handling.
 - Extraction status reporting.
 
-### Transformation – 7 Marks
-
+### Transformation 
 - JSON parsing.
 - Data cleaning.
 - Duplicate handling.
@@ -415,7 +406,7 @@ The project is designed to address the three main components of the ETL assignme
 - Processed CSV generation.
 - Summary and data quality reports.
 
-### PostgreSQL and SQL – 5 Marks
+### PostgreSQL and SQL 
 
 - PostgreSQL database integration.
 - Relational database schema.
