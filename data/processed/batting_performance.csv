@@ -1,0 +1,742 @@
+match_id,match_date,format_name,opponent,venue,competition,innings,player_name,runs,balls_faced,fours,sixes,dismissal,team,match_result,is_out,batting_average_in_dataset,strike_rate_in_dataset,runs_per_innings
+1082592,2017-04-06,IPL,Mumbai Indians,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,12,12,1,0,,Rising Pune Supergiant,,False,38.30281690140845,100.0,12
+1082594,2017-04-08,IPL,Kings XI Punjab,"Holkar Cricket Stadium, Indore",Indian Premier League,1,MS Dhoni,5,11,0,0,caught and bowled,Rising Pune Supergiant,,True,38.30281690140845,45.45454545454545,5
+1082599,2017-04-11,IPL,Delhi Daredevils,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,11,14,0,1,caught,Rising Pune Supergiant,,True,38.30281690140845,78.57142857142857,11
+1082603,2017-04-14,IPL,Gujarat Lions,"Saurashtra Cricket Association Stadium, Rajkot",Indian Premier League,1,MS Dhoni,5,8,0,0,lbw,Rising Pune Supergiant,,True,38.30281690140845,62.5,5
+1082607,2017-04-16,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,1,MS Dhoni,28,25,3,1,bowled,Rising Pune Supergiant,,True,38.30281690140845,112.00000000000001,28
+1082615,2017-04-22,IPL,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,61,34,5,3,,Rising Pune Supergiant,,False,38.30281690140845,179.41176470588235,61
+1082618,2017-04-24,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,7,11,0,0,bowled,Rising Pune Supergiant,,True,38.30281690140845,63.63636363636363,7
+1082620,2017-04-26,IPL,Kolkata Knight Riders,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,23,11,1,2,stumped,Rising Pune Supergiant,,True,38.30281690140845,209.0909090909091,23
+1082624,2017-04-29,IPL,Royal Challengers Bangalore,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,21,17,1,1,,Rising Pune Supergiant,,False,38.30281690140845,123.52941176470588,21
+1082629,2017-05-01,IPL,Gujarat Lions,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,26,33,1,1,caught,Rising Pune Supergiant,,True,38.30281690140845,78.78787878787878,26
+1082631,2017-05-03,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,5,9,0,0,caught,Rising Pune Supergiant,,True,38.30281690140845,55.55555555555556,5
+1082634,2017-05-06,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,1,MS Dhoni,31,21,2,2,caught,Rising Pune Supergiant,,True,38.30281690140845,147.61904761904762,31
+1082642,2017-05-12,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,5,5,0,0,run out,Rising Pune Supergiant,,True,38.30281690140845,100.0,5
+1082647,2017-05-16,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,40,26,0,5,,Rising Pune Supergiant,,False,38.30281690140845,153.84615384615387,40
+1082650,2017-05-21,IPL,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,2,MS Dhoni,10,13,1,0,caught,Rising Pune Supergiant,,True,38.30281690140845,76.92307692307693,10
+1136561,2018-04-07,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,5,5,0,0,lbw,Chennai Super Kings,,True,38.30281690140845,100.0,5
+1136565,2018-04-10,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,25,28,1,1,caught,Chennai Super Kings,,True,38.30281690140845,89.28571428571429,25
+1136572,2018-04-15,IPL,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Indian Premier League,2,MS Dhoni,79,44,6,5,,Chennai Super Kings,,False,38.30281690140845,179.54545454545453,79
+1136577,2018-04-20,IPL,Rajasthan Royals,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,5,3,1,0,caught,Chennai Super Kings,,True,38.30281690140845,166.66666666666669,5
+1136580,2018-04-22,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,1,MS Dhoni,25,12,3,1,,Chennai Super Kings,,False,38.30281690140845,208.33333333333334,25
+1136584,2018-04-25,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,2,MS Dhoni,70,34,1,7,,Chennai Super Kings,,False,38.30281690140845,205.88235294117646,70
+1136587,2018-04-28,IPL,Mumbai Indians,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,26,21,3,1,caught,Chennai Super Kings,,True,38.30281690140845,123.80952380952381,26
+1136590,2018-04-30,IPL,Delhi Daredevils,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,51,22,2,5,,Chennai Super Kings,,False,38.30281690140845,231.81818181818184,51
+1136593,2018-05-03,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,43,25,1,4,,Chennai Super Kings,,False,38.30281690140845,172.0,43
+1136595,2018-05-05,IPL,Royal Challengers Bangalore,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,31,23,1,3,,Chennai Super Kings,,False,38.30281690140845,134.7826086956522,31
+1136603,2018-05-11,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,1,MS Dhoni,33,23,1,1,,Chennai Super Kings,,False,38.30281690140845,143.47826086956522,33
+1136606,2018-05-13,IPL,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,20,14,1,1,,Chennai Super Kings,,False,38.30281690140845,142.85714285714286,20
+1136612,2018-05-18,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,17,23,1,0,caught,Chennai Super Kings,,True,38.30281690140845,73.91304347826086,17
+1136616,2018-05-20,IPL,Kings XI Punjab,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,16,7,1,1,,Chennai Super Kings,,False,38.30281690140845,228.57142857142856,16
+1136617,2018-05-22,IPL,Sunrisers Hyderabad,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,9,18,1,0,bowled,Chennai Super Kings,,True,38.30281690140845,50.0,9
+1175360,2019-03-26,IPL,Delhi Capitals,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,32,35,2,1,,Chennai Super Kings,,False,38.30281690140845,91.42857142857143,32
+1175367,2019-03-31,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,75,46,4,4,,Chennai Super Kings,,False,38.30281690140845,163.04347826086956,75
+1175370,2019-04-03,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,12,21,0,0,caught,Chennai Super Kings,,True,38.30281690140845,57.14285714285714,12
+1178393,2019-04-06,IPL,Kings XI Punjab,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,37,23,4,1,,Chennai Super Kings,,False,38.30281690140845,160.8695652173913,37
+1178400,2019-04-11,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,2,MS Dhoni,58,43,2,3,bowled,Chennai Super Kings,,True,38.30281690140845,134.88372093023256,58
+1178404,2019-04-14,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,16,13,0,1,lbw,Chennai Super Kings,,True,38.30281690140845,123.07692307692308,16
+1178414,2019-04-21,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,2,MS Dhoni,84,48,5,7,,Chennai Super Kings,,False,38.30281690140845,175.0,84
+1178425,2019-05-01,IPL,Delhi Capitals,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,44,22,4,3,,Chennai Super Kings,,False,38.30281690140845,200.0,44
+1178430,2019-05-05,IPL,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Indian Premier League,1,MS Dhoni,10,12,0,0,,Chennai Super Kings,,False,38.30281690140845,83.33333333333334,10
+1181764,2019-05-07,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,37,29,0,3,,Chennai Super Kings,,False,38.30281690140845,127.58620689655173,37
+1181767,2019-05-10,IPL,Delhi Capitals,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Indian Premier League,2,MS Dhoni,9,9,1,0,caught,Chennai Super Kings,,True,38.30281690140845,100.0,9
+1181768,2019-05-12,IPL,Mumbai Indians,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,2,MS Dhoni,2,8,0,0,run out,Chennai Super Kings,,True,38.30281690140845,25.0,2
+1216492,2020-09-19,IPL,Mumbai Indians,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,2,MS Dhoni,0,2,0,0,,Chennai Super Kings,,False,38.30281690140845,0.0,0
+1216496,2020-09-22,IPL,Rajasthan Royals,Sharjah Cricket Stadium,Indian Premier League,2,MS Dhoni,29,17,0,3,,Chennai Super Kings,,False,38.30281690140845,170.58823529411765,29
+1216501,2020-10-07,IPL,Kolkata Knight Riders,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,2,MS Dhoni,11,12,1,0,bowled,Chennai Super Kings,,True,38.30281690140845,91.66666666666666,11
+1216509,2020-10-17,IPL,Delhi Capitals,Sharjah Cricket Stadium,Indian Premier League,1,MS Dhoni,3,5,0,0,caught,Chennai Super Kings,,True,38.30281690140845,60.0,3
+1216516,2020-10-02,IPL,Sunrisers Hyderabad,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,47,36,4,1,,Chennai Super Kings,,False,38.30281690140845,130.55555555555557,47
+1216521,2020-10-23,IPL,Mumbai Indians,Sharjah Cricket Stadium,Indian Premier League,1,MS Dhoni,16,16,2,1,caught,Chennai Super Kings,,True,38.30281690140845,100.0,16
+1216525,2020-10-10,IPL,Royal Challengers Bangalore,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,10,6,0,1,caught,Chennai Super Kings,,True,38.30281690140845,166.66666666666669,10
+1216528,2020-10-13,IPL,Sunrisers Hyderabad,Dubai International Cricket Stadium,Indian Premier League,1,MS Dhoni,21,13,2,1,caught,Chennai Super Kings,,True,38.30281690140845,161.53846153846155,21
+1216533,2020-10-19,IPL,Rajasthan Royals,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,1,MS Dhoni,28,28,2,0,run out,Chennai Super Kings,,True,38.30281690140845,100.0,28
+1216536,2020-10-29,IPL,Kolkata Knight Riders,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,1,4,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,25.0,1
+1216539,2020-09-25,IPL,Delhi Capitals,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,15,12,2,0,caught,Chennai Super Kings,,True,38.30281690140845,125.0,15
+1216544,2020-10-25,IPL,Royal Challengers Bangalore,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,19,21,3,0,,Chennai Super Kings,,False,38.30281690140845,90.47619047619048,19
+1254059,2021-04-10,IPL,Delhi Capitals,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,0,2,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,0.0,0
+1254069,2021-04-19,IPL,Rajasthan Royals,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,18,17,2,0,caught,Chennai Super Kings,,True,38.30281690140845,105.88235294117648,18
+1254072,2021-04-21,IPL,Kolkata Knight Riders,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,17,8,2,1,caught,Chennai Super Kings,,True,38.30281690140845,212.5,17
+1254076,2021-04-25,IPL,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,2,3,0,0,,Chennai Super Kings,,False,38.30281690140845,66.66666666666666,2
+1254091,2021-09-30,IPL,Sunrisers Hyderabad,Sharjah Cricket Stadium,Indian Premier League,2,MS Dhoni,14,11,1,1,,Chennai Super Kings,,False,38.30281690140845,127.27272727272727,14
+1254094,2021-10-07,IPL,Punjab Kings,Dubai International Cricket Stadium,Indian Premier League,1,MS Dhoni,12,15,2,0,bowled,Chennai Super Kings,,True,38.30281690140845,80.0,12
+1254098,2021-09-26,IPL,Kolkata Knight Riders,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,2,MS Dhoni,1,4,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,25.0,1
+1254104,2021-09-19,IPL,Mumbai Indians,Dubai International Cricket Stadium,Indian Premier League,1,MS Dhoni,3,5,0,0,caught,Chennai Super Kings,,True,38.30281690140845,60.0,3
+1254110,2021-10-04,IPL,Delhi Capitals,Dubai International Cricket Stadium,Indian Premier League,1,MS Dhoni,18,27,0,0,caught,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,18
+1254113,2021-09-24,IPL,Royal Challengers Bangalore,Sharjah Cricket Stadium,Indian Premier League,2,MS Dhoni,11,9,2,0,,Chennai Super Kings,,False,38.30281690140845,122.22222222222223,11
+1254114,2021-10-10,IPL,Delhi Capitals,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,18,6,3,1,,Chennai Super Kings,,False,38.30281690140845,300.0,18
+1304047,2022-03-26,IPL,Kolkata Knight Riders,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,50,38,7,1,,Chennai Super Kings,,False,38.30281690140845,131.57894736842107,50
+1304053,2022-03-31,IPL,Lucknow Super Giants,"Brabourne Stadium, Mumbai",Indian Premier League,1,MS Dhoni,16,6,2,1,,Chennai Super Kings,,False,38.30281690140845,266.66666666666663,16
+1304057,2022-04-03,IPL,Punjab Kings,"Brabourne Stadium, Mumbai",Indian Premier League,2,MS Dhoni,23,28,1,1,caught,Chennai Super Kings,,True,38.30281690140845,82.14285714285714,23
+1304063,2022-04-09,IPL,Sunrisers Hyderabad,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,1,MS Dhoni,3,6,0,0,caught,Chennai Super Kings,,True,38.30281690140845,50.0,3
+1304079,2022-04-21,IPL,Mumbai Indians,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,2,MS Dhoni,28,13,3,1,,Chennai Super Kings,,False,38.30281690140845,215.3846153846154,28
+1304084,2022-04-25,IPL,Punjab Kings,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,12,8,1,1,caught,Chennai Super Kings,,True,38.30281690140845,150.0,12
+1304092,2022-05-01,IPL,Sunrisers Hyderabad,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,8,7,1,0,caught,Chennai Super Kings,,True,38.30281690140845,114.28571428571428,8
+1304095,2022-05-04,IPL,Royal Challengers Bangalore,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,2,3,0,0,caught,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,2
+1304101,2022-05-08,IPL,Delhi Capitals,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,1,MS Dhoni,21,8,1,2,,Chennai Super Kings,,False,38.30281690140845,262.5,21
+1304105,2022-05-12,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,36,33,4,2,,Chennai Super Kings,,False,38.30281690140845,109.09090909090908,36
+1304108,2022-05-15,IPL,Gujarat Titans,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,7,10,0,0,caught,Chennai Super Kings,,True,38.30281690140845,70.0,7
+1304114,2022-05-20,IPL,Rajasthan Royals,"Brabourne Stadium, Mumbai",Indian Premier League,1,MS Dhoni,26,28,1,1,caught,Chennai Super Kings,,True,38.30281690140845,92.85714285714286,26
+1359475,2023-03-31,IPL,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",Indian Premier League,1,MS Dhoni,14,7,1,1,,Chennai Super Kings,,False,38.30281690140845,200.0,14
+1359480,2023-04-03,IPL,Lucknow Super Giants,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,12,3,0,2,caught,Chennai Super Kings,,True,38.30281690140845,400.0,12
+1359491,2023-04-12,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,32,17,1,3,,Chennai Super Kings,,False,38.30281690140845,188.23529411764704,32
+1359498,2023-04-17,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,1,MS Dhoni,1,1,0,0,,Chennai Super Kings,,False,38.30281690140845,100.0,1
+1359507,2023-04-23,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,2,3,0,0,,Chennai Super Kings,,False,38.30281690140845,66.66666666666666,2
+1359515,2023-04-30,IPL,Punjab Kings,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,13,4,0,2,,Chennai Super Kings,,False,38.30281690140845,325.0,13
+1359523,2023-05-06,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,2,3,0,0,,Chennai Super Kings,,False,38.30281690140845,66.66666666666666,2
+1359529,2023-05-10,IPL,Delhi Capitals,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,20,9,1,2,caught,Chennai Super Kings,,True,38.30281690140845,222.22222222222223,20
+1359535,2023-05-14,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,2,3,0,0,,Chennai Super Kings,,False,38.30281690140845,66.66666666666666,2
+1359541,2023-05-20,IPL,Delhi Capitals,Arun Jaitley Stadium,Indian Premier League,1,MS Dhoni,5,4,0,0,,Chennai Super Kings,,False,38.30281690140845,125.0,5
+1370350,2023-05-23,IPL,Gujarat Titans,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,1,2,0,0,caught,Chennai Super Kings,,True,38.30281690140845,50.0,1
+1370353,2023-05-29,IPL,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",Indian Premier League,2,MS Dhoni,0,1,0,0,caught,Chennai Super Kings,,True,38.30281690140845,0.0,0
+1422131,2024-03-31,IPL,Delhi Capitals,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Indian Premier League,2,MS Dhoni,37,16,4,3,,Chennai Super Kings,,False,38.30281690140845,231.25,37
+1422136,2024-04-05,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,1,MS Dhoni,1,2,0,0,,Chennai Super Kings,,False,38.30281690140845,50.0,1
+1426260,2024-04-08,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,1,3,0,0,,Chennai Super Kings,,False,38.30281690140845,33.33333333333333,1
+1426267,2024-04-14,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,20,4,0,3,,Chennai Super Kings,,False,38.30281690140845,500.0,20
+1426272,2024-04-19,IPL,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Indian Premier League,1,MS Dhoni,28,9,3,2,,Chennai Super Kings,,False,38.30281690140845,311.11111111111114,28
+1426277,2024-04-23,IPL,Lucknow Super Giants,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,4,1,1,0,,Chennai Super Kings,,False,38.30281690140845,400.0,4
+1426284,2024-04-28,IPL,Sunrisers Hyderabad,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,5,2,1,0,,Chennai Super Kings,,False,38.30281690140845,250.0,5
+1426287,2024-05-01,IPL,Punjab Kings,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,14,11,1,1,run out,Chennai Super Kings,,True,38.30281690140845,127.27272727272727,14
+1426291,2024-05-05,IPL,Punjab Kings,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Indian Premier League,1,MS Dhoni,0,1,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,0.0,0
+1426297,2024-05-10,IPL,Gujarat Titans,"Narendra Modi Stadium, Ahmedabad",Indian Premier League,2,MS Dhoni,26,11,1,3,,Chennai Super Kings,,False,38.30281690140845,236.36363636363637,26
+1426306,2024-05-18,IPL,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,2,MS Dhoni,25,13,3,1,caught,Chennai Super Kings,,True,38.30281690140845,192.30769230769232,25
+1473440,2025-03-23,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,0,2,0,0,,Chennai Super Kings,,False,38.30281690140845,0.0,0
+1473445,2025-03-28,IPL,Royal Challengers Bengaluru,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,30,16,3,2,,Chennai Super Kings,,False,38.30281690140845,187.5,30
+1473448,2025-03-30,IPL,Rajasthan Royals,"Barsapara Cricket Stadium, Guwahati",Indian Premier League,2,MS Dhoni,16,11,1,1,caught,Chennai Super Kings,,True,38.30281690140845,145.45454545454547,16
+1473454,2025-04-05,IPL,Delhi Capitals,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,30,26,1,1,,Chennai Super Kings,,False,38.30281690140845,115.38461538461537,30
+1473459,2025-04-08,IPL,Punjab Kings,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Indian Premier League,2,MS Dhoni,27,12,1,3,caught,Chennai Super Kings,,True,38.30281690140845,225.0,27
+1473462,2025-04-11,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,1,4,0,0,lbw,Chennai Super Kings,,True,38.30281690140845,25.0,1
+1473467,2025-04-14,IPL,Lucknow Super Giants,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Indian Premier League,2,MS Dhoni,26,11,4,1,,Chennai Super Kings,,False,38.30281690140845,236.36363636363637,26
+1473475,2025-04-20,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,4,6,0,0,caught,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,4
+1473480,2025-04-25,IPL,Sunrisers Hyderabad,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,6,10,1,0,caught,Chennai Super Kings,,True,38.30281690140845,60.0,6
+1473486,2025-04-30,IPL,Punjab Kings,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,11,4,1,1,caught,Chennai Super Kings,,True,38.30281690140845,275.0,11
+1473489,2025-05-03,IPL,Royal Challengers Bengaluru,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,2,MS Dhoni,12,8,0,1,lbw,Chennai Super Kings,,True,38.30281690140845,150.0,12
+1473494,2025-05-07,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,17,18,0,1,,Chennai Super Kings,,False,38.30281690140845,94.44444444444444,17
+1473500,2025-05-20,IPL,Rajasthan Royals,Arun Jaitley Stadium,Indian Premier League,1,MS Dhoni,16,17,0,1,caught,Chennai Super Kings,,True,38.30281690140845,94.11764705882352,16
+335983,2008-04-19,IPL,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Indian Premier League,1,MS Dhoni,2,3,0,0,lbw,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,2
+335989,2008-04-23,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,30,16,4,1,caught,Chennai Super Kings,,True,38.30281690140845,187.5,30
+335993,2008-04-26,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,43,27,3,2,,Chennai Super Kings,,False,38.30281690140845,159.25925925925927,43
+335996,2008-04-28,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bangalore",Indian Premier League,1,MS Dhoni,65,30,9,3,caught,Chennai Super Kings,,True,38.30281690140845,216.66666666666666,65
+336001,2008-05-02,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,32,27,2,1,caught,Chennai Super Kings,,True,38.30281690140845,118.5185185185185,32
+336005,2008-05-04,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,1,MS Dhoni,1,7,0,0,caught,Chennai Super Kings,,True,38.30281690140845,14.285714285714285,1
+336007,2008-05-06,IPL,Deccan Chargers,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,23,31,2,0,caught,Chennai Super Kings,,True,38.30281690140845,74.19354838709677,23
+336009,2008-05-08,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,33,33,3,0,caught,Chennai Super Kings,,True,38.30281690140845,100.0,33
+336013,2008-05-10,IPL,Kings XI Punjab,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,60,43,2,4,,Chennai Super Kings,,False,38.30281690140845,139.53488372093022,60
+336018,2008-05-14,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,43,35,6,1,,Chennai Super Kings,,False,38.30281690140845,122.85714285714286,43
+336029,2008-05-21,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,4,8,0,0,caught,Chennai Super Kings,,True,38.30281690140845,50.0,4
+336033,2008-05-24,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,12,8,2,0,caught,Chennai Super Kings,,True,38.30281690140845,150.0,12
+336037,2008-05-27,IPL,Deccan Chargers,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,2,MS Dhoni,37,25,4,1,caught,Chennai Super Kings,,True,38.30281690140845,148.0,37
+336040,2008-06-01,IPL,Rajasthan Royals,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,1,MS Dhoni,29,17,1,2,,Chennai Super Kings,,False,38.30281690140845,170.58823529411765,29
+392181,2009-04-18,IPL,Mumbai Indians,"Newlands, Cape Town",Indian Premier League,2,MS Dhoni,36,26,1,2,bowled,Chennai Super Kings,,True,38.30281690140845,138.46153846153845,36
+392185,2009-04-20,IPL,Royal Challengers Bangalore,"St George's Park, Port Elizabeth",Indian Premier League,1,MS Dhoni,16,14,0,1,caught,Chennai Super Kings,,True,38.30281690140845,114.28571428571428,16
+392189,2009-04-23,IPL,Delhi Daredevils,"Kingsmead, Durban",Indian Premier League,2,MS Dhoni,5,7,0,0,caught,Chennai Super Kings,,True,38.30281690140845,71.42857142857143,5
+392196,2009-04-27,IPL,Deccan Chargers,"Kingsmead, Durban",Indian Premier League,1,MS Dhoni,22,22,1,1,caught,Chennai Super Kings,,True,38.30281690140845,100.0,22
+392202,2009-04-30,IPL,Rajasthan Royals,"SuperSport Park, Centurion",Indian Premier League,1,MS Dhoni,22,19,0,1,,Chennai Super Kings,,False,38.30281690140845,115.78947368421053,22
+392206,2009-05-02,IPL,Delhi Daredevils,"Wanderers Stadium, Johannesburg",Indian Premier League,1,MS Dhoni,6,7,0,0,caught,Chennai Super Kings,,True,38.30281690140845,85.71428571428571,6
+392209,2009-05-04,IPL,Deccan Chargers,"Buffalo Park, East London",Indian Premier League,1,MS Dhoni,58,37,6,1,,Chennai Super Kings,,False,38.30281690140845,156.75675675675674,58
+392214,2009-05-07,IPL,Kings XI Punjab,"SuperSport Park, Centurion",Indian Premier League,1,MS Dhoni,56,27,7,2,,Chennai Super Kings,,False,38.30281690140845,207.4074074074074,56
+392224,2009-05-14,IPL,Royal Challengers Bangalore,"Kingsmead, Durban",Indian Premier League,1,MS Dhoni,18,20,1,0,caught and bowled,Chennai Super Kings,,True,38.30281690140845,90.0,18
+392227,2009-05-16,IPL,Mumbai Indians,"St George's Park, Port Elizabeth",Indian Premier League,2,MS Dhoni,23,22,2,0,,Chennai Super Kings,,False,38.30281690140845,104.54545454545455,23
+392231,2009-05-18,IPL,Kolkata Knight Riders,"SuperSport Park, Centurion",Indian Premier League,1,MS Dhoni,40,28,4,1,,Chennai Super Kings,,False,38.30281690140845,142.85714285714286,40
+392234,2009-05-20,IPL,Kings XI Punjab,"Kingsmead, Durban",Indian Premier League,1,MS Dhoni,2,2,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,100.0,2
+392238,2009-05-23,IPL,Royal Challengers Bangalore,"Wanderers Stadium, Johannesburg",Indian Premier League,1,MS Dhoni,28,30,0,0,caught,Chennai Super Kings,,True,38.30281690140845,93.33333333333333,28
+419110,2010-03-14,IPL,Deccan Chargers,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,42,29,3,2,bowled,Chennai Super Kings,,True,38.30281690140845,144.82758620689654,42
+419113,2010-03-16,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,66,33,6,3,,Chennai Super Kings,,False,38.30281690140845,200.0,66
+419129,2010-03-28,IPL,Rajasthan Royals,"Sardar Patel Stadium, Motera, Ahmedabad",Indian Premier League,2,MS Dhoni,21,19,2,0,run out,Chennai Super Kings,,True,38.30281690140845,110.5263157894737,21
+419133,2010-03-31,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,14,19,1,0,caught,Chennai Super Kings,,True,38.30281690140845,73.68421052631578,14
+419137,2010-04-03,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,0,1,0,0,caught,Chennai Super Kings,,True,38.30281690140845,0.0,0
+419142,2010-04-06,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,31,18,4,0,caught and bowled,Chennai Super Kings,,True,38.30281690140845,172.22222222222223,31
+419147,2010-04-10,IPL,Deccan Chargers,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Indian Premier League,1,MS Dhoni,7,13,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,53.84615384615385,7
+419155,2010-04-15,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,0,2,0,0,caught,Chennai Super Kings,,True,38.30281690140845,0.0,0
+419159,2010-04-18,IPL,Kings XI Punjab,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Indian Premier League,2,MS Dhoni,54,29,5,2,,Chennai Super Kings,,False,38.30281690140845,186.20689655172413,54
+419163,2010-04-22,IPL,Deccan Chargers,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,1,MS Dhoni,30,32,3,0,caught,Chennai Super Kings,,True,38.30281690140845,93.75,30
+419165,2010-04-25,IPL,Mumbai Indians,"Dr DY Patil Sports Academy, Navi Mumbai",Indian Premier League,1,MS Dhoni,22,15,2,1,caught,Chennai Super Kings,,True,38.30281690140845,146.66666666666666,22
+501198,2011-04-08,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,29,21,1,1,caught,Chennai Super Kings,,True,38.30281690140845,138.0952380952381,29
+501206,2011-04-13,IPL,Kings XI Punjab,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Indian Premier League,1,MS Dhoni,43,20,4,2,bowled,Chennai Super Kings,,True,38.30281690140845,215.0,43
+501211,2011-04-16,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,22,16,1,1,caught,Chennai Super Kings,,True,38.30281690140845,137.5,22
+501215,2011-04-18,IPL,Kochi Tuskers Kerala,"Nehru Stadium, Kochi",Indian Premier League,1,MS Dhoni,14,13,1,1,,Chennai Super Kings,,False,38.30281690140845,107.6923076923077,14
+501221,2011-04-22,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,3,6,0,0,caught,Chennai Super Kings,,True,38.30281690140845,50.0,3
+501226,2011-04-25,IPL,Pune Warriors,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,26,21,2,1,stumped,Chennai Super Kings,,True,38.30281690140845,123.80952380952381,26
+501236,2011-05-01,IPL,Deccan Chargers,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,21,22,1,1,stumped,Chennai Super Kings,,True,38.30281690140845,95.45454545454545,21
+501249,2011-05-09,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,1,MS Dhoni,41,19,3,3,,Chennai Super Kings,,False,38.30281690140845,215.78947368421052,41
+501253,2011-05-12,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,63,31,5,4,,Chennai Super Kings,,False,38.30281690140845,203.2258064516129,63
+501261,2011-05-18,IPL,Kochi Tuskers Kerala,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,9,6,1,0,caught,Chennai Super Kings,,True,38.30281690140845,150.0,9
+501266,2011-05-22,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bangalore",Indian Premier League,1,MS Dhoni,70,40,3,6,,Chennai Super Kings,,False,38.30281690140845,175.0,70
+501268,2011-05-24,IPL,Royal Challengers Bangalore,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,29,19,3,1,caught,Chennai Super Kings,,True,38.30281690140845,152.63157894736844,29
+501271,2011-05-28,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,22,13,0,2,caught,Chennai Super Kings,,True,38.30281690140845,169.23076923076923,22
+548306,2012-04-04,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,4,6,0,0,run out,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,4
+548311,2012-04-07,IPL,Deccan Chargers,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Indian Premier League,1,MS Dhoni,7,9,0,0,caught,Chennai Super Kings,,True,38.30281690140845,77.77777777777779,7
+548316,2012-04-10,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,1,MS Dhoni,11,18,0,0,caught,Chennai Super Kings,,True,38.30281690140845,61.111111111111114,11
+548318,2012-04-12,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,41,24,1,2,caught,Chennai Super Kings,,True,38.30281690140845,170.83333333333331,41
+548322,2012-04-14,IPL,Pune Warriors,"Subrata Roy Sahara Stadium, Pune",Indian Premier League,1,MS Dhoni,26,28,1,0,caught,Chennai Super Kings,,True,38.30281690140845,92.85714285714286,26
+548330,2012-04-19,IPL,Pune Warriors,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,28,12,3,1,,Chennai Super Kings,,False,38.30281690140845,233.33333333333334,28
+548332,2012-04-21,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,15,12,1,0,,Chennai Super Kings,,False,38.30281690140845,125.0,15
+548343,2012-04-28,IPL,Kings XI Punjab,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,1,4,0,0,run out,Chennai Super Kings,,True,38.30281690140845,25.0,1
+548347,2012-04-30,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,34,30,2,0,,Chennai Super Kings,,False,38.30281690140845,113.33333333333333,34
+548352,2012-05-04,IPL,Deccan Chargers,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,34,28,2,0,bowled,Chennai Super Kings,,True,38.30281690140845,121.42857142857142,34
+548355,2012-05-06,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,1,MS Dhoni,25,15,2,1,caught,Chennai Super Kings,,True,38.30281690140845,166.66666666666669,25
+548361,2012-05-10,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,2,MS Dhoni,10,16,1,0,caught,Chennai Super Kings,,True,38.30281690140845,62.5,10
+548368,2012-05-14,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,28,21,3,1,bowled,Chennai Super Kings,,True,38.30281690140845,133.33333333333331,28
+548371,2012-05-17,IPL,Kings XI Punjab,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Indian Premier League,1,MS Dhoni,6,16,1,0,caught,Chennai Super Kings,,True,38.30281690140845,37.5,6
+548379,2012-05-23,IPL,Mumbai Indians,"M Chinnaswamy Stadium, Bangalore",Indian Premier League,1,MS Dhoni,51,20,6,2,,Chennai Super Kings,,False,38.30281690140845,254.99999999999997,51
+548380,2012-05-25,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,23,10,1,2,caught,Chennai Super Kings,,True,38.30281690140845,229.99999999999997,23
+548381,2012-05-27,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,14,9,2,0,,Chennai Super Kings,,False,38.30281690140845,155.55555555555557,14
+598002,2013-04-06,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,51,26,5,3,caught,Chennai Super Kings,,True,38.30281690140845,196.15384615384613,51
+598012,2013-04-13,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,33,23,1,2,caught,Chennai Super Kings,,True,38.30281690140845,143.47826086956522,33
+598015,2013-04-15,IPL,Pune Warriors,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,10,13,0,0,caught,Chennai Super Kings,,True,38.30281690140845,76.92307692307693,10
+598020,2013-04-18,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,1,MS Dhoni,44,23,5,1,caught,Chennai Super Kings,,True,38.30281690140845,191.30434782608697,44
+598022,2013-04-20,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,9,7,0,0,run out,Chennai Super Kings,,True,38.30281690140845,128.57142857142858,9
+598026,2013-04-22,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,21,16,1,0,caught,Chennai Super Kings,,True,38.30281690140845,131.25,21
+598030,2013-04-25,IPL,Sunrisers Hyderabad,MA Chidambaram Stadium,Indian Premier League,2,MS Dhoni,67,37,7,4,,Chennai Super Kings,,False,38.30281690140845,181.08108108108107,67
+598034,2013-04-28,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,18,12,1,1,,Chennai Super Kings,,False,38.30281690140845,150.0,18
+598038,2013-04-30,IPL,Pune Warriors,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,45,16,4,3,,Chennai Super Kings,,False,38.30281690140845,281.25,45
+598041,2013-05-02,IPL,Kings XI Punjab,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,2,2,0,0,run out,Chennai Super Kings,,True,38.30281690140845,100.0,2
+598046,2013-05-05,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,10,12,1,0,caught,Chennai Super Kings,,True,38.30281690140845,83.33333333333334,10
+598051,2013-05-08,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,1,MS Dhoni,4,3,0,0,caught,Chennai Super Kings,,True,38.30281690140845,133.33333333333331,4
+598058,2013-05-12,IPL,Rajasthan Royals,"Sawai Mansingh Stadium, Jaipur",Indian Premier League,1,MS Dhoni,2,3,0,0,caught,Chennai Super Kings,,True,38.30281690140845,66.66666666666666,2
+598062,2013-05-14,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,58,35,2,4,,Chennai Super Kings,,False,38.30281690140845,165.71428571428572,58
+598068,2013-05-18,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bangalore",Indian Premier League,2,MS Dhoni,24,10,2,2,caught,Chennai Super Kings,,True,38.30281690140845,240.0,24
+598073,2013-05-26,IPL,Mumbai Indians,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,63,45,3,5,,Chennai Super Kings,,False,38.30281690140845,140.0,63
+729283,2014-04-18,IPL,Kings XI Punjab,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,1,MS Dhoni,26,11,3,1,caught,Chennai Super Kings,,True,38.30281690140845,236.36363636363637,26
+729293,2014-04-21,IPL,Delhi Daredevils,"Sheikh Zayed Stadium, Abu Dhabi",Indian Premier League,1,MS Dhoni,32,15,2,2,caught,Chennai Super Kings,,True,38.30281690140845,213.33333333333334,32
+729297,2014-04-23,IPL,Rajasthan Royals,Dubai International Cricket Stadium,Indian Premier League,1,MS Dhoni,5,8,0,0,caught,Chennai Super Kings,,True,38.30281690140845,62.5,5
+729303,2014-04-25,IPL,Mumbai Indians,Dubai International Cricket Stadium,Indian Premier League,2,MS Dhoni,14,11,1,1,,Chennai Super Kings,,False,38.30281690140845,127.27272727272727,14
+729311,2014-04-27,IPL,Sunrisers Hyderabad,Sharjah Cricket Stadium,Indian Premier League,2,MS Dhoni,13,14,1,0,,Chennai Super Kings,,False,38.30281690140845,92.85714285714286,13
+733971,2014-05-02,IPL,Kolkata Knight Riders,"JSCA International Stadium Complex, Ranchi",Indian Premier League,1,MS Dhoni,22,17,1,1,,Chennai Super Kings,,False,38.30281690140845,129.41176470588235,22
+733981,2014-05-05,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,12,5,1,1,,Chennai Super Kings,,False,38.30281690140845,240.0,12
+733987,2014-05-07,IPL,Kings XI Punjab,"Barabati Stadium, Cuttack",Indian Premier League,2,MS Dhoni,23,20,0,1,caught,Chennai Super Kings,,True,38.30281690140845,114.99999999999999,23
+733995,2014-05-10,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,22,12,1,1,,Chennai Super Kings,,False,38.30281690140845,183.33333333333331,22
+734003,2014-05-13,IPL,Rajasthan Royals,"JSCA International Stadium Complex, Ranchi",Indian Premier League,2,MS Dhoni,26,16,1,1,,Chennai Super Kings,,False,38.30281690140845,162.5,26
+734013,2014-05-18,IPL,Royal Challengers Bangalore,"JSCA International Stadium Complex, Ranchi",Indian Premier League,1,MS Dhoni,7,6,1,0,caught,Chennai Super Kings,,True,38.30281690140845,116.66666666666667,7
+734023,2014-05-20,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,21,15,1,1,,Chennai Super Kings,,False,38.30281690140845,140.0,21
+734029,2014-05-22,IPL,Sunrisers Hyderabad,"JSCA International Stadium Complex, Ranchi",Indian Premier League,1,MS Dhoni,57,41,2,4,,Chennai Super Kings,,False,38.30281690140845,139.02439024390242,57
+734035,2014-05-24,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bangalore",Indian Premier League,2,MS Dhoni,49,28,4,3,,Chennai Super Kings,,False,38.30281690140845,175.0,49
+734047,2014-05-30,IPL,Kings XI Punjab,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,42,31,3,3,,Chennai Super Kings,,False,38.30281690140845,135.48387096774192,42
+829707,2015-04-09,IPL,Delhi Daredevils,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,30,27,1,2,caught,Chennai Super Kings,,True,38.30281690140845,111.11111111111111,30
+829711,2015-04-11,IPL,Sunrisers Hyderabad,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,53,29,4,4,caught,Chennai Super Kings,,True,38.30281690140845,182.75862068965517,53
+829723,2015-04-30,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,1,4,0,0,bowled,Chennai Super Kings,,True,38.30281690140845,25.0,1
+829729,2015-04-17,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,3,6,0,0,caught and bowled,Chennai Super Kings,,True,38.30281690140845,50.0,3
+829735,2015-04-19,IPL,Rajasthan Royals,"Narendra Modi Stadium, Ahmedabad",Indian Premier League,1,MS Dhoni,31,37,4,0,,Chennai Super Kings,,False,38.30281690140845,83.78378378378379,31
+829745,2015-04-22,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,1,MS Dhoni,13,13,2,0,caught,Chennai Super Kings,,True,38.30281690140845,100.0,13
+829753,2015-04-25,IPL,Kings XI Punjab,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,41,27,2,2,,Chennai Super Kings,,False,38.30281690140845,151.85185185185185,41
+829765,2015-04-28,IPL,Kolkata Knight Riders,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,3,6,0,0,caught,Chennai Super Kings,,True,38.30281690140845,50.0,3
+829773,2015-05-02,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,2,MS Dhoni,20,16,2,0,bowled,Chennai Super Kings,,True,38.30281690140845,125.0,20
+829779,2015-05-04,IPL,Royal Challengers Bangalore,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,29,18,2,2,caught,Chennai Super Kings,,True,38.30281690140845,161.11111111111111,29
+829789,2015-05-08,IPL,Mumbai Indians,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,39,32,2,2,,Chennai Super Kings,,False,38.30281690140845,121.875,39
+829797,2015-05-10,IPL,Rajasthan Royals,MA Chidambaram Stadium,Indian Premier League,1,MS Dhoni,13,7,1,1,,Chennai Super Kings,,False,38.30281690140845,185.71428571428572,13
+829801,2015-05-12,IPL,Delhi Daredevils,"Shaheed Veer Narayan Singh International Stadium, Raipur",Indian Premier League,1,MS Dhoni,27,24,3,1,caught,Chennai Super Kings,,True,38.30281690140845,112.5,27
+829809,2015-05-16,IPL,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Indian Premier League,2,MS Dhoni,25,16,2,2,,Chennai Super Kings,,False,38.30281690140845,156.25,25
+829817,2015-05-19,IPL,Mumbai Indians,"Wankhede Stadium, Mumbai",Indian Premier League,2,MS Dhoni,0,1,0,0,lbw,Chennai Super Kings,,True,38.30281690140845,0.0,0
+829821,2015-05-22,IPL,Royal Challengers Bangalore,"JSCA International Stadium Complex, Ranchi",Indian Premier League,2,MS Dhoni,26,29,1,0,caught,Chennai Super Kings,,True,38.30281690140845,89.65517241379311,26
+829823,2015-05-24,IPL,Mumbai Indians,"Eden Gardens, Kolkata",Indian Premier League,2,MS Dhoni,18,13,1,1,bowled,Chennai Super Kings,,True,38.30281690140845,138.46153846153845,18
+980911,2016-04-14,IPL,Gujarat Lions,"Saurashtra Cricket Association Stadium, Rajkot",Indian Premier League,1,MS Dhoni,22,10,2,1,,Rising Pune Supergiants,,False,38.30281690140845,220.00000000000003,22
+980919,2016-04-17,IPL,Kings XI Punjab,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Indian Premier League,1,MS Dhoni,1,2,0,0,caught,Rising Pune Supergiants,,True,38.30281690140845,50.0,1
+980931,2016-04-22,IPL,Royal Challengers Bangalore,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,2,MS Dhoni,41,38,3,0,caught,Rising Pune Supergiants,,True,38.30281690140845,107.89473684210526,41
+980939,2016-04-24,IPL,Kolkata Knight Riders,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,23,12,2,1,,Rising Pune Supergiants,,False,38.30281690140845,191.66666666666669,23
+980943,2016-04-26,IPL,Sunrisers Hyderabad,"Rajiv Gandhi International Stadium, Uppal",Indian Premier League,2,MS Dhoni,5,4,1,0,caught,Rising Pune Supergiants,,True,38.30281690140845,125.0,5
+980949,2016-04-29,IPL,Gujarat Lions,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,30,18,2,2,,Rising Pune Supergiants,,False,38.30281690140845,166.66666666666669,30
+980957,2016-05-01,IPL,Mumbai Indians,"Maharashtra Cricket Association Stadium, Pune",Indian Premier League,1,MS Dhoni,24,24,2,0,caught,Rising Pune Supergiants,,True,38.30281690140845,100.0,24
+980965,2016-05-05,IPL,Delhi Daredevils,"Feroz Shah Kotla, Delhi",Indian Premier League,2,MS Dhoni,27,20,1,2,caught,Rising Pune Supergiants,,True,38.30281690140845,135.0,27
+980969,2016-05-07,IPL,Royal Challengers Bangalore,"M Chinnaswamy Stadium, Bengaluru",Indian Premier League,1,MS Dhoni,9,8,0,1,caught,Rising Pune Supergiants,,True,38.30281690140845,112.5,9
+980979,2016-05-10,IPL,Sunrisers Hyderabad,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Indian Premier League,2,MS Dhoni,30,20,1,2,run out,Rising Pune Supergiants,,True,38.30281690140845,150.0,30
+980989,2016-05-14,IPL,Kolkata Knight Riders,"Eden Gardens, Kolkata",Indian Premier League,1,MS Dhoni,8,22,0,0,,Rising Pune Supergiants,,False,38.30281690140845,36.36363636363637,8
+981005,2016-05-21,IPL,Kings XI Punjab,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Indian Premier League,2,MS Dhoni,64,32,4,5,,Rising Pune Supergiants,,False,38.30281690140845,200.0,64
+1022361,2017-06-08,ODI,Sri Lanka,The Oval,ICC Champions Trophy,1,MS Dhoni,63,52,7,2,caught,India,,True,51.37,121.15384615384615,63
+1022375,2017-06-18,ODI,Pakistan,The Oval,ICC Champions Trophy,2,MS Dhoni,4,16,0,0,caught,India,,True,51.37,25.0,4
+1030219,2016-10-16,ODI,New Zealand,"Himachal Pradesh Cricket Association Stadium, Dharamsala",New Zealand in India ODI Series,2,MS Dhoni,21,24,1,1,run out,India,,True,51.37,87.5,21
+1030221,2016-10-20,ODI,New Zealand,"Feroz Shah Kotla, Delhi",New Zealand in India ODI Series,2,MS Dhoni,39,65,3,0,caught and bowled,India,,True,51.37,60.0,39
+1030223,2016-10-23,ODI,New Zealand,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",New Zealand in India ODI Series,2,MS Dhoni,80,91,6,3,caught,India,,True,51.37,87.91208791208791,80
+1030225,2016-10-26,ODI,New Zealand,"JSCA International Stadium Complex, Ranchi",New Zealand in India ODI Series,2,MS Dhoni,11,31,0,0,bowled,India,,True,51.37,35.483870967741936,11
+1030227,2016-10-29,ODI,New Zealand,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",New Zealand in India ODI Series,1,MS Dhoni,41,59,4,1,lbw,India,,True,51.37,69.49152542372882,41
+1034819,2017-01-15,ODI,England,"Maharashtra Cricket Association Stadium, Pune",England in India ODI Series,2,MS Dhoni,6,6,1,0,caught,India,,True,51.37,100.0,6
+1034821,2017-01-19,ODI,England,"Barabati Stadium, Cuttack",England in India ODI Series,1,MS Dhoni,134,122,10,6,caught,India,,True,51.37,109.8360655737705,134
+1034823,2017-01-22,ODI,England,"Eden Gardens, Kolkata",England in India ODI Series,2,MS Dhoni,25,36,1,1,caught,India,,True,51.37,69.44444444444444,25
+1098206,2017-06-23,ODI,West Indies,"Queen's Park Oval, Port of Spain, Trinidad",India in West Indies ODI Series,1,MS Dhoni,9,9,1,0,,India,,False,51.37,100.0,9
+1098207,2017-06-25,ODI,West Indies,"Queen's Park Oval, Port of Spain, Trinidad",India in West Indies ODI Series,1,MS Dhoni,13,13,1,0,,India,,False,51.37,100.0,13
+1098208,2017-06-30,ODI,West Indies,"Sir Vivian Richards Stadium, North Sound, Antigua",India in West Indies ODI Series,1,MS Dhoni,78,79,4,2,,India,,False,51.37,98.73417721518987,78
+1098209,2017-07-02,ODI,West Indies,"Sir Vivian Richards Stadium, North Sound, Antigua",India in West Indies ODI Series,2,MS Dhoni,54,114,1,0,caught,India,,True,51.37,47.368421052631575,54
+1109606,2017-08-24,ODI,Sri Lanka,Pallekele International Cricket Stadium,India tour of Sri Lanka,2,MS Dhoni,45,68,1,0,,India,,False,51.37,66.17647058823529,45
+1109607,2017-08-27,ODI,Sri Lanka,Pallekele International Cricket Stadium,India tour of Sri Lanka,2,MS Dhoni,67,86,4,1,,India,,False,51.37,77.90697674418605,67
+1109608,2017-08-31,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India tour of Sri Lanka,1,MS Dhoni,49,42,5,1,,India,,False,51.37,116.66666666666667,49
+1109609,2017-09-03,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India tour of Sri Lanka,2,MS Dhoni,1,1,0,0,,India,,False,51.37,100.0,1
+1119496,2017-09-17,ODI,Australia,MA Chidambaram Stadium,Australia tour of India,1,MS Dhoni,79,88,4,2,caught,India,,True,51.37,89.77272727272727,79
+1119497,2017-09-21,ODI,Australia,"Eden Gardens, Kolkata",Australia tour of India,1,MS Dhoni,5,10,1,0,caught,India,,True,51.37,50.0,5
+1119498,2017-09-24,ODI,Australia,"Holkar Cricket Stadium, Indore",Australia tour of India,2,MS Dhoni,3,6,0,0,,India,,False,51.37,50.0,3
+1119499,2017-09-28,ODI,Australia,"M Chinnaswamy Stadium, Bengaluru",Australia tour of India,2,MS Dhoni,13,10,1,1,bowled,India,,True,51.37,130.0,13
+1119547,2018-07-14,ODI,England,Lord's,India tour of Ireland and England,2,MS Dhoni,37,59,2,0,caught,India,,True,51.37,62.71186440677966,37
+1119548,2018-07-17,ODI,England,Headingley,India tour of Ireland and England,1,MS Dhoni,42,66,4,0,caught,India,,True,51.37,63.63636363636363,42
+1120090,2017-10-22,ODI,New Zealand,"Wankhede Stadium, Mumbai",New Zealand tour of India,1,MS Dhoni,25,42,2,0,caught,India,,True,51.37,59.523809523809526,25
+1120091,2017-10-25,ODI,New Zealand,"Maharashtra Cricket Association Stadium, Pune",New Zealand tour of India,2,MS Dhoni,18,21,3,0,,India,,False,51.37,85.71428571428571,18
+1120092,2017-10-29,ODI,New Zealand,"Green Park, Kanpur",New Zealand tour of India,1,MS Dhoni,25,17,3,0,caught,India,,True,51.37,147.05882352941177,25
+1122279,2018-02-01,ODI,South Africa,"Kingsmead, Durban",India tour of South Africa,2,MS Dhoni,4,3,1,0,,India,,False,51.37,133.33333333333331,4
+1122281,2018-02-07,ODI,South Africa,"Newlands, Cape Town",India tour of South Africa,1,MS Dhoni,10,22,0,0,caught,India,,True,51.37,45.45454545454545,10
+1122282,2018-02-10,ODI,South Africa,"Wanderers Stadium, Johannesburg",India tour of South Africa,1,MS Dhoni,42,43,3,1,,India,,False,51.37,97.67441860465115,42
+1122283,2018-02-13,ODI,South Africa,"St George's Park, Port Elizabeth",India tour of South Africa,1,MS Dhoni,13,17,1,0,caught,India,,True,51.37,76.47058823529412,13
+1122726,2017-12-10,ODI,Sri Lanka,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Sri Lanka tour of India,1,MS Dhoni,65,87,10,2,caught,India,,True,51.37,74.71264367816092,65
+1122727,2017-12-13,ODI,Sri Lanka,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Sri Lanka tour of India,1,MS Dhoni,7,5,0,1,lbw,India,,True,51.37,140.0,7
+1144490,2019-06-05,ODI,South Africa,"The Rose Bowl, Southampton",World Cup,2,MS Dhoni,34,46,2,0,caught and bowled,India,,True,51.37,73.91304347826086,34
+1144496,2019-06-09,ODI,Australia,The Oval,World Cup,1,MS Dhoni,27,14,3,1,caught and bowled,India,,True,51.37,192.85714285714286,27
+1144504,2019-06-16,ODI,Pakistan,Old Trafford,World Cup,1,MS Dhoni,1,2,0,0,caught,India,,True,51.37,50.0,1
+1144516,2019-06-27,ODI,West Indies,Old Trafford,World Cup,1,MS Dhoni,56,61,3,2,,India,,False,51.37,91.80327868852459,56
+1144520,2019-06-30,ODI,England,Edgbaston,World Cup,2,MS Dhoni,42,31,4,1,,India,,False,51.37,135.48387096774192,42
+1144522,2019-07-02,ODI,Bangladesh,Edgbaston,World Cup,1,MS Dhoni,35,33,4,0,caught,India,,True,51.37,106.06060606060606,35
+1144528,2019-07-09,ODI,New Zealand,Old Trafford,World Cup,2,MS Dhoni,50,72,1,1,run out,India,,True,51.37,69.44444444444444,50
+1144997,2019-01-12,ODI,Australia,Sydney Cricket Ground,India tour of Australia,2,MS Dhoni,51,96,3,1,lbw,India,,True,51.37,53.125,51
+1144998,2019-01-15,ODI,Australia,Adelaide Oval,India tour of Australia,2,MS Dhoni,55,54,0,2,,India,,False,51.37,101.85185185185186,55
+1144999,2019-01-18,ODI,Australia,Melbourne Cricket Ground,India tour of Australia,2,MS Dhoni,87,114,6,0,,India,,False,51.37,76.31578947368422,87
+1153246,2018-09-18,ODI,Hong Kong,Dubai International Cricket Stadium,Asia Cup,1,MS Dhoni,0,3,0,0,caught,India,,True,51.37,0.0,0
+1153249,2018-09-21,ODI,Bangladesh,Dubai International Cricket Stadium,Asia Cup,2,MS Dhoni,33,37,3,0,caught,India,,True,51.37,89.1891891891892,33
+1153255,2018-09-28,ODI,Bangladesh,Dubai International Cricket Stadium,Asia Cup,2,MS Dhoni,36,67,3,0,caught,India,,True,51.37,53.73134328358209,36
+1153692,2019-01-26,ODI,New Zealand,"Bay Oval, Mount Maunganui",India tour of New Zealand,1,MS Dhoni,48,33,5,1,,India,,False,51.37,145.45454545454547,48
+1153695,2019-02-03,ODI,New Zealand,"Westpac Stadium, Wellington",India tour of New Zealand,1,MS Dhoni,1,6,0,0,bowled,India,,True,51.37,16.666666666666664,1
+1157755,2018-10-24,ODI,West Indies,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",West Indies tour of India,1,MS Dhoni,20,25,0,1,bowled,India,,True,51.37,80.0,20
+1157756,2018-10-27,ODI,West Indies,"Maharashtra Cricket Association Stadium, Pune",West Indies tour of India,2,MS Dhoni,7,11,0,0,caught,India,,True,51.37,63.63636363636363,7
+1157757,2018-10-29,ODI,West Indies,"Brabourne Stadium, Mumbai",West Indies tour of India,1,MS Dhoni,23,15,2,0,caught,India,,True,51.37,153.33333333333334,23
+1168242,2019-03-02,ODI,Australia,"Rajiv Gandhi International Stadium, Uppal",Australia tour of India,2,MS Dhoni,59,72,6,1,,India,,False,51.37,81.94444444444444,59
+1168243,2019-03-05,ODI,Australia,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Australia tour of India,1,MS Dhoni,0,1,0,0,caught,India,,True,51.37,0.0,0
+1168244,2019-03-08,ODI,Australia,"JSCA International Stadium Complex, Ranchi",Australia tour of India,2,MS Dhoni,26,42,2,1,bowled,India,,True,51.37,61.904761904761905,26
+214742,2005-07-31,ODI,West Indies,Rangiri Dambulla International Stadium,Indian Oil Cup,2,MS Dhoni,15,11,1,1,,India,,False,51.37,136.36363636363635,15
+217481,2005-08-29,ODI,Zimbabwe,Harare Sports Club,Videocon Triangular Series,1,MS Dhoni,56,46,2,4,caught,India,,True,51.37,121.73913043478262,56
+217979,2005-09-04,ODI,Zimbabwe,Harare Sports Club,Videocon Triangular Series,2,MS Dhoni,67,63,1,3,,India,,False,51.37,106.34920634920636,67
+218250,2005-09-06,ODI,New Zealand,Harare Sports Club,Videocon Triangular Series,1,MS Dhoni,11,16,1,0,lbw,India,,True,51.37,68.75,11
+223018,2005-10-25,ODI,Sri Lanka,"Vidarbha Cricket Association Ground, Nagpur",Sri Lanka tour of India,1,MS Dhoni,38,28,3,2,caught,India,,True,51.37,135.71428571428572,38
+223902,2005-11-03,ODI,Sri Lanka,"Nehru Stadium, Pune",Sri Lanka tour of India,2,MS Dhoni,45,43,1,2,,India,,False,51.37,104.65116279069768,45
+224231,2005-11-06,ODI,Sri Lanka,"Sardar Patel Stadium, Motera, Ahmedabad",Sri Lanka tour of India,1,MS Dhoni,0,1,0,0,lbw,India,,True,51.37,0.0,0
+225437,2005-11-12,ODI,Sri Lanka,"Reliance Stadium, Vadodara",Sri Lanka tour of India,2,MS Dhoni,80,73,9,3,caught,India,,True,51.37,109.58904109589041,80
+225959,2005-11-16,ODI,South Africa,"Rajiv Gandhi International Stadium, Uppal",South Africa tour of India,1,MS Dhoni,17,28,1,0,run out,India,,True,51.37,60.71428571428571,17
+226359,2005-11-28,ODI,South Africa,"Wankhede Stadium, Mumbai",South Africa tour of India,2,MS Dhoni,12,26,1,0,caught,India,,True,51.37,46.15384615384615,12
+235831,2006-02-06,ODI,Pakistan,"Arbab Niaz Stadium, Peshawar",India in Pakistan ODI Series,1,MS Dhoni,68,53,11,1,caught,India,,True,51.37,128.30188679245282,68
+236809,2006-02-13,ODI,Pakistan,"Gaddafi Stadium, Lahore",India in Pakistan ODI Series,2,MS Dhoni,72,46,13,0,,India,,False,51.37,156.52173913043478,72
+237222,2006-02-16,ODI,Pakistan,Multan Cricket Stadium,India in Pakistan ODI Series,2,MS Dhoni,2,5,0,0,,India,,False,51.37,40.0,2
+237571,2006-02-19,ODI,Pakistan,"National Stadium, Karachi",India in Pakistan ODI Series,2,MS Dhoni,77,56,6,4,,India,,False,51.37,137.5,77
+238188,2006-03-28,ODI,England,"Feroz Shah Kotla, Delhi",England in India ODI Series,1,MS Dhoni,20,28,2,0,caught,India,,True,51.37,71.42857142857143,20
+238189,2006-03-31,ODI,England,"Nahar Singh Stadium, Faridabad",England in India ODI Series,2,MS Dhoni,38,55,2,0,bowled,India,,True,51.37,69.0909090909091,38
+238190,2006-04-03,ODI,England,"Nehru Stadium, Fatorda, Margao",England in India ODI Series,1,MS Dhoni,13,6,1,1,,India,,False,51.37,216.66666666666666,13
+238193,2006-04-12,ODI,England,"Keenan Stadium, Jamshedpur",England in India ODI Series,1,MS Dhoni,96,106,10,3,caught,India,,True,51.37,90.56603773584906,96
+239916,2006-05-20,ODI,West Indies,Sabina Park,India in West Indies ODI Series,2,MS Dhoni,2,7,0,0,bowled,India,,True,51.37,28.57142857142857,2
+239917,2006-05-23,ODI,West Indies,"Warner Park, St Kitts",India in West Indies ODI Series,1,MS Dhoni,15,26,1,0,run out,India,,True,51.37,57.692307692307686,15
+239918,2006-05-26,ODI,West Indies,"Queen's Park Oval, Port of Spain, Trinidad",India in West Indies ODI Series,1,MS Dhoni,46,58,6,0,,India,,False,51.37,79.3103448275862,46
+239919,2006-05-28,ODI,West Indies,"Queen's Park Oval, Port of Spain, Trinidad",India in West Indies ODI Series,2,MS Dhoni,14,19,2,0,bowled,India,,True,51.37,73.68421052631578,14
+244510,2006-04-18,ODI,Pakistan,"Sheikh Zayed Stadium, Abu Dhabi",DLF Cup,1,MS Dhoni,3,10,0,0,bowled,India,,True,51.37,30.0,3
+244511,2006-04-19,ODI,Pakistan,"Sheikh Zayed Stadium, Abu Dhabi",DLF Cup,1,MS Dhoni,59,72,5,0,bowled,India,,True,51.37,81.94444444444444,59
+247464,2007-03-17,ODI,Bangladesh,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup,1,MS Dhoni,0,3,0,0,caught,India,,True,51.37,0.0,0
+247468,2007-03-19,ODI,Bermuda,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup,1,MS Dhoni,29,25,2,1,caught,India,,True,51.37,115.99999999999999,29
+247476,2007-03-23,ODI,Sri Lanka,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup,2,MS Dhoni,0,1,0,0,lbw,India,,True,51.37,0.0,0
+249211,2006-11-22,ODI,South Africa,"Kingsmead, Durban",India in South Africa ODI Series,2,MS Dhoni,14,27,3,0,caught,India,,True,51.37,51.85185185185185,14
+249212,2006-11-26,ODI,South Africa,"Newlands, Cape Town",India in South Africa ODI Series,2,MS Dhoni,55,48,3,4,caught,India,,True,51.37,114.58333333333333,55
+249213,2006-11-29,ODI,South Africa,"St George's Park, Port Elizabeth",India in South Africa ODI Series,2,MS Dhoni,26,21,4,1,caught,India,,True,51.37,123.80952380952381,26
+249214,2006-12-03,ODI,South Africa,"SuperSport Park, Centurion",India in South Africa ODI Series,1,MS Dhoni,44,49,2,2,caught,India,,True,51.37,89.79591836734694,44
+249745,2006-10-15,ODI,England,"Sawai Mansingh Stadium, Jaipur",ICC Champions Trophy,2,MS Dhoni,7,22,0,0,caught,India,,True,51.37,31.818181818181817,7
+249753,2006-10-26,ODI,West Indies,"Sardar Patel Stadium, Motera, Ahmedabad",ICC Champions Trophy,1,MS Dhoni,51,65,1,2,run out,India,,True,51.37,78.46153846153847,51
+249756,2006-10-29,ODI,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",ICC Champions Trophy,1,MS Dhoni,28,23,2,0,lbw,India,,True,51.37,121.73913043478262,28
+256607,2006-09-14,ODI,West Indies,"Kinrara Academy Oval, Kuala Lumpur",DLF Cup,1,MS Dhoni,2,10,0,0,bowled,India,,True,51.37,20.0,2
+256612,2006-09-20,ODI,West Indies,"Kinrara Academy Oval, Kuala Lumpur",DLF Cup,1,MS Dhoni,18,13,4,0,bowled,India,,True,51.37,138.46153846153845,18
+256614,2006-09-22,ODI,Australia,"Kinrara Academy Oval, Kuala Lumpur",DLF Cup,2,MS Dhoni,23,34,0,1,caught,India,,True,51.37,67.64705882352942,23
+258471,2007-08-21,ODI,England,"The Rose Bowl, Southampton",NatWest Series,2,MS Dhoni,19,60,1,0,caught,India,,True,51.37,31.666666666666664,19
+258472,2007-08-24,ODI,England,"County Ground, Bristol",NatWest Series,1,MS Dhoni,21,18,3,0,caught,India,,True,51.37,116.66666666666667,21
+258473,2007-08-27,ODI,England,Edgbaston,NatWest Series,2,MS Dhoni,13,20,0,0,caught,India,,True,51.37,65.0,13
+258474,2007-08-30,ODI,England,Old Trafford,NatWest Series,1,MS Dhoni,13,18,1,0,bowled,India,,True,51.37,72.22222222222221,13
+258475,2007-09-02,ODI,England,Headingley,NatWest Series,1,MS Dhoni,24,17,3,0,caught,India,,True,51.37,141.1764705882353,24
+258476,2007-09-05,ODI,England,The Oval,NatWest Series,2,MS Dhoni,35,37,3,0,bowled,India,,True,51.37,94.5945945945946,35
+258477,2007-09-08,ODI,England,Lord's,NatWest Series,1,MS Dhoni,50,72,4,1,caught,India,,True,51.37,69.44444444444444,50
+267709,2007-01-31,ODI,West Indies,"Reliance Stadium, Vadodara",West Indies in India ODI Series,1,MS Dhoni,40,20,1,3,,India,,False,51.37,200.0,40
+267712,2007-02-11,ODI,Sri Lanka,"Madhavrao Scindia Cricket Ground, Rajkot",Sri Lanka in India ODI Series,2,MS Dhoni,48,68,1,0,caught,India,,True,51.37,70.58823529411765,48
+267715,2007-02-14,ODI,Sri Lanka,"Nehru Stadium, Fatorda, Margao",Sri Lanka in India ODI Series,2,MS Dhoni,67,74,4,0,,India,,False,51.37,90.54054054054053,67
+282688,2007-05-10,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh ODI Series,2,MS Dhoni,91,106,7,0,,India,,False,51.37,85.84905660377359,91
+282689,2007-05-12,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh ODI Series,1,MS Dhoni,36,54,4,0,caught,India,,True,51.37,66.66666666666666,36
+289107,2007-06-06,ODI,Africa XI,"M Chinnaswamy Stadium, Bangalore",Afro-Asia Cup,1,MS Dhoni,2,4,0,0,run out,Asia XI,,True,51.37,50.0,2
+289108,2007-06-09,ODI,Africa XI,MA Chidambaram Stadium,Afro-Asia Cup,1,MS Dhoni,33,38,2,2,bowled,Asia XI,,True,51.37,86.8421052631579,33
+289110,2007-06-10,ODI,Africa XI,MA Chidambaram Stadium,Afro-Asia Cup,1,MS Dhoni,139,97,15,5,,Asia XI,,False,51.37,143.29896907216494,139
+291359,2008-02-03,ODI,Australia,Brisbane Cricket Ground,Commonwealth Bank Series,1,MS Dhoni,37,61,1,0,caught,India,,True,51.37,60.65573770491803,37
+291360,2008-02-05,ODI,Sri Lanka,Brisbane Cricket Ground,Commonwealth Bank Series,1,MS Dhoni,88,95,5,1,,India,,False,51.37,92.63157894736842,88
+291362,2008-02-10,ODI,Australia,Melbourne Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,17,54,0,0,,India,,False,51.37,31.48148148148148,17
+291365,2008-02-17,ODI,Australia,Adelaide Oval,Commonwealth Bank Series,2,MS Dhoni,37,50,1,0,run out,India,,True,51.37,74.0,37
+291366,2008-02-19,ODI,Sri Lanka,Adelaide Oval,Commonwealth Bank Series,2,MS Dhoni,50,68,0,0,,India,,False,51.37,73.52941176470588,50
+291368,2008-02-24,ODI,Australia,Sydney Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,36,66,4,0,caught,India,,True,51.37,54.54545454545454,36
+291371,2008-03-02,ODI,Australia,Sydney Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,15,12,3,0,,India,,False,51.37,125.0,15
+291372,2008-03-04,ODI,Australia,Brisbane Cricket Ground,Commonwealth Bank Series,1,MS Dhoni,36,37,2,1,caught,India,,True,51.37,97.2972972972973,36
+293077,2007-06-29,ODI,South Africa,"Civil Service Cricket Club, Stormont, Belfast",Future Cup,2,MS Dhoni,0,4,0,0,bowled,India,,True,51.37,0.0,0
+293078,2007-07-01,ODI,South Africa,"Civil Service Cricket Club, Stormont, Belfast",Future Cup,2,MS Dhoni,14,11,2,0,,India,,False,51.37,127.27272727272727,14
+297794,2007-10-02,ODI,Australia,"Nehru Stadium, Kochi",Australia in India ODI Series,2,MS Dhoni,58,88,2,2,caught,India,,True,51.37,65.9090909090909,58
+297795,2007-10-05,ODI,Australia,"Rajiv Gandhi International Stadium, Uppal",Australia in India ODI Series,2,MS Dhoni,33,37,4,0,caught,India,,True,51.37,89.1891891891892,33
+297796,2007-10-08,ODI,Australia,"Sector 16 Stadium, Chandigarh",Australia in India ODI Series,1,MS Dhoni,50,35,5,1,,India,,False,51.37,142.85714285714286,50
+297797,2007-10-11,ODI,Australia,"Reliance Stadium, Vadodara",Australia in India ODI Series,1,MS Dhoni,4,7,1,0,caught,India,,True,51.37,57.14285714285714,4
+297798,2007-10-14,ODI,Australia,"Vidarbha Cricket Association Ground, Nagpur",Australia in India ODI Series,2,MS Dhoni,26,29,2,1,caught,India,,True,51.37,89.65517241379311,26
+297799,2007-10-17,ODI,Australia,"Wankhede Stadium, Mumbai",Australia in India ODI Series,2,MS Dhoni,5,11,1,0,caught,India,,True,51.37,45.45454545454545,5
+297801,2007-11-05,ODI,Pakistan,"Nehru Stadium, Guwahati",Pakistan in India ODI Series,2,MS Dhoni,63,77,8,0,caught,India,,True,51.37,81.81818181818183,63
+297802,2007-11-08,ODI,Pakistan,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Pakistan in India ODI Series,1,MS Dhoni,4,10,0,0,caught,India,,True,51.37,40.0,4
+297803,2007-11-11,ODI,Pakistan,"Green Park, Kanpur",Pakistan in India ODI Series,1,MS Dhoni,49,52,4,2,bowled,India,,True,51.37,94.23076923076923,49
+297804,2007-11-15,ODI,Pakistan,"Captain Roop Singh Stadium, Gwalior",Pakistan in India ODI Series,2,MS Dhoni,45,45,3,1,,India,,False,51.37,100.0,45
+297805,2007-11-18,ODI,Pakistan,"Sawai Mansingh Stadium, Jaipur",Pakistan in India ODI Series,2,MS Dhoni,24,32,1,0,caught,India,,True,51.37,75.0,24
+335349,2008-06-25,ODI,Hong Kong,"National Stadium, Karachi",Asia Cup,1,MS Dhoni,109,96,6,6,,India,,False,51.37,113.54166666666667,109
+335351,2008-06-26,ODI,Pakistan,"National Stadium, Karachi",Asia Cup,2,MS Dhoni,26,30,0,1,,India,,False,51.37,86.66666666666667,26
+335355,2008-07-02,ODI,Pakistan,"National Stadium, Karachi",Asia Cup,1,MS Dhoni,76,96,4,0,caught,India,,True,51.37,79.16666666666666,76
+335356,2008-07-03,ODI,Sri Lanka,"National Stadium, Karachi",Asia Cup,2,MS Dhoni,67,62,5,1,bowled,India,,True,51.37,108.06451612903226,67
+335358,2008-07-06,ODI,Sri Lanka,"National Stadium, Karachi",Asia Cup,2,MS Dhoni,49,74,4,0,caught,India,,True,51.37,66.21621621621621,49
+343732,2008-08-18,ODI,Sri Lanka,Rangiri Dambulla International Stadium,India in Sri Lanka ODI Series,1,MS Dhoni,6,28,0,0,caught,India,,True,51.37,21.428571428571427,6
+343733,2008-08-20,ODI,Sri Lanka,Rangiri Dambulla International Stadium,India in Sri Lanka ODI Series,2,MS Dhoni,39,54,3,0,bowled,India,,True,51.37,72.22222222222221,39
+343734,2008-08-24,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,1,MS Dhoni,76,80,8,0,caught,India,,True,51.37,95.0,76
+343736,2008-08-29,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,2,MS Dhoni,1,7,0,0,bowled,India,,True,51.37,14.285714285714285,1
+345469,2008-06-10,ODI,Pakistan,"Shere Bangla National Stadium, Mirpur",Kitply Cup,1,MS Dhoni,24,23,5,0,lbw,India,,True,51.37,104.34782608695652,24
+345471,2008-06-14,ODI,Pakistan,"Shere Bangla National Stadium, Mirpur",Kitply Cup,2,MS Dhoni,64,59,3,2,caught,India,,True,51.37,108.47457627118644,64
+361043,2008-11-14,ODI,England,"Madhavrao Scindia Cricket Ground, Rajkot",England in India ODI Series,1,MS Dhoni,39,32,3,1,bowled,India,,True,51.37,121.875,39
+361044,2008-11-17,ODI,England,"Maharani Usharaje Trust Cricket Ground, Indore",England in India ODI Series,1,MS Dhoni,15,26,1,0,bowled,India,,True,51.37,57.692307692307686,15
+361045,2008-11-20,ODI,England,"Green Park, Kanpur",England in India ODI Series,2,MS Dhoni,29,51,4,0,,India,,False,51.37,56.86274509803921,29
+361046,2008-11-23,ODI,England,"M Chinnaswamy Stadium, Bangalore",England in India ODI Series,1,MS Dhoni,9,5,0,1,bowled,India,,True,51.37,180.0,9
+361047,2008-11-26,ODI,England,"Barabati Stadium, Cuttack",England in India ODI Series,2,MS Dhoni,50,61,5,0,lbw,India,,True,51.37,81.9672131147541,50
+366341,2008-08-27,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,1,MS Dhoni,71,80,4,0,caught,India,,True,51.37,88.75,71
+366623,2009-03-03,ODI,New Zealand,"McLean Park, Napier",India in New Zealand ODI Series,1,MS Dhoni,84,89,6,0,,India,,False,51.37,94.3820224719101,84
+366625,2009-03-14,ODI,New Zealand,"Eden Park, Auckland",India in New Zealand ODI Series,1,MS Dhoni,9,21,1,0,bowled,India,,True,51.37,42.857142857142854,9
+366626,2009-03-06,ODI,New Zealand,"Westpac Stadium, Wellington",India in New Zealand ODI Series,1,MS Dhoni,23,19,2,0,,India,,False,51.37,121.05263157894737,23
+366627,2009-03-08,ODI,New Zealand,"AMI Stadium, Christchurch",India in New Zealand ODI Series,1,MS Dhoni,68,58,5,2,caught,India,,True,51.37,117.24137931034481,68
+377313,2009-06-26,ODI,West Indies,Sabina Park,India in West Indies ODI Series,1,MS Dhoni,41,46,2,1,run out,India,,True,51.37,89.13043478260869,41
+377314,2009-06-28,ODI,West Indies,Sabina Park,India in West Indies ODI Series,1,MS Dhoni,95,130,6,2,bowled,India,,True,51.37,73.07692307692307,95
+377315,2009-07-03,ODI,West Indies,"Beausejour Stadium, Gros Islet, St Lucia",India in West Indies ODI Series,2,MS Dhoni,46,34,2,1,,India,,False,51.37,135.29411764705884,46
+386530,2009-01-28,ODI,Sri Lanka,Rangiri Dambulla International Stadium,India in Sri Lanka ODI Series,2,MS Dhoni,61,65,5,0,,India,,False,51.37,93.84615384615384,61
+386531,2009-01-31,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,1,MS Dhoni,23,35,0,0,caught,India,,True,51.37,65.71428571428571,23
+386532,2009-02-03,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,1,MS Dhoni,35,45,1,0,,India,,False,51.37,77.77777777777779,35
+386533,2009-02-05,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,1,MS Dhoni,94,96,4,2,caught,India,,True,51.37,97.91666666666666,94
+386534,2009-02-08,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,2,MS Dhoni,53,58,1,2,caught,India,,True,51.37,91.37931034482759,53
+403381,2009-09-12,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",Compaq Cup,2,MS Dhoni,8,18,0,0,bowled,India,,True,51.37,44.44444444444444,8
+403382,2009-09-11,ODI,New Zealand,"R Premadasa Stadium, Colombo",Compaq Cup,2,MS Dhoni,35,65,4,0,,India,,False,51.37,53.84615384615385,35
+403383,2009-09-14,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",Compaq Cup,1,MS Dhoni,56,62,3,0,caught,India,,True,51.37,90.32258064516128,56
+415278,2009-09-26,ODI,Pakistan,"SuperSport Park, Centurion",ICC Champions Trophy,2,MS Dhoni,3,9,0,0,lbw,India,,True,51.37,33.33333333333333,3
+416236,2009-10-25,ODI,Australia,"Reliance Stadium, Vadodara",Australia in India ODI Series,2,MS Dhoni,34,46,4,0,caught,India,,True,51.37,73.91304347826086,34
+416237,2009-10-28,ODI,Australia,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Australia in India ODI Series,1,MS Dhoni,124,107,9,3,caught,India,,True,51.37,115.88785046728971,124
+416238,2009-10-31,ODI,Australia,"Feroz Shah Kotla, Delhi",Australia in India ODI Series,2,MS Dhoni,71,95,6,0,,India,,False,51.37,74.73684210526315,71
+416239,2009-11-02,ODI,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Australia in India ODI Series,2,MS Dhoni,26,46,2,0,caught,India,,True,51.37,56.52173913043478,26
+416240,2009-11-05,ODI,Australia,"Rajiv Gandhi International Stadium, Uppal",Australia in India ODI Series,2,MS Dhoni,6,15,0,0,caught,India,,True,51.37,40.0,6
+416241,2009-11-08,ODI,Australia,"Nehru Stadium, Guwahati",Australia in India ODI Series,1,MS Dhoni,24,77,1,0,lbw,India,,True,51.37,31.16883116883117,24
+430886,2009-12-15,ODI,Sri Lanka,"Madhavrao Scindia Cricket Ground, Rajkot",Sri Lanka in India ODI Series,1,MS Dhoni,72,53,7,3,caught,India,,True,51.37,135.8490566037736,72
+430887,2009-12-18,ODI,Sri Lanka,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Sri Lanka in India ODI Series,1,MS Dhoni,107,111,8,2,caught,India,,True,51.37,96.3963963963964,107
+433568,2011-02-27,ODI,England,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup,1,MS Dhoni,31,25,3,1,caught,India,,True,51.37,124.0,31
+433578,2011-03-06,ODI,Ireland,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup,2,MS Dhoni,34,50,2,0,lbw,India,,True,51.37,68.0,34
+433582,2011-03-09,ODI,Netherlands,"Feroz Shah Kotla, Delhi",ICC Cricket World Cup,2,MS Dhoni,19,40,2,0,,India,,False,51.37,47.5,19
+433586,2011-03-12,ODI,South Africa,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",ICC Cricket World Cup,1,MS Dhoni,12,21,0,0,,India,,False,51.37,57.14285714285714,12
+433599,2011-03-20,ODI,West Indies,MA Chidambaram Stadium,ICC Cricket World Cup,1,MS Dhoni,22,30,1,0,stumped,India,,True,51.37,73.33333333333333,22
+433601,2011-03-24,ODI,Australia,"Sardar Patel Stadium, Motera, Ahmedabad",ICC Cricket World Cup,2,MS Dhoni,7,8,1,0,caught,India,,True,51.37,87.5,7
+433605,2011-03-30,ODI,Pakistan,"Punjab Cricket Association Stadium, Mohali, Chandigarh",ICC Cricket World Cup,1,MS Dhoni,25,42,2,0,lbw,India,,True,51.37,59.523809523809526,25
+433606,2011-04-02,ODI,Sri Lanka,"Wankhede Stadium, Mumbai",ICC Cricket World Cup,2,MS Dhoni,91,79,8,2,,India,,False,51.37,115.18987341772151,91
+434259,2010-01-05,ODI,Sri Lanka,"Shere Bangla National Stadium, Mirpur",Tri-Nation Tournament in Bangladesh,1,MS Dhoni,37,70,3,0,caught,India,,True,51.37,52.85714285714286,37
+434260,2010-01-07,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",Tri-Nation Tournament in Bangladesh,2,MS Dhoni,101,107,9,0,,India,,False,51.37,94.39252336448598,101
+434263,2010-01-11,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",Tri-Nation Tournament in Bangladesh,2,MS Dhoni,32,35,3,0,caught,India,,True,51.37,91.42857142857143,32
+434264,2010-01-13,ODI,Sri Lanka,"Shere Bangla National Stadium, Mirpur",Tri-Nation Tournament in Bangladesh,1,MS Dhoni,14,19,3,0,caught,India,,True,51.37,73.68421052631578,14
+441827,2010-02-21,ODI,South Africa,"Sawai Mansingh Stadium, Jaipur",South Africa in India ODI Series,1,MS Dhoni,26,29,2,0,caught,India,,True,51.37,89.65517241379311,26
+441828,2010-02-24,ODI,South Africa,"Captain Roop Singh Stadium, Gwalior",South Africa in India ODI Series,1,MS Dhoni,68,35,7,4,,India,,False,51.37,194.28571428571428,68
+441829,2010-02-27,ODI,South Africa,"Sardar Patel Stadium, Motera, Ahmedabad",South Africa in India ODI Series,2,MS Dhoni,9,7,0,1,caught,India,,True,51.37,128.57142857142858,9
+455232,2010-06-16,ODI,Bangladesh,Rangiri Dambulla International Stadium,Asia Cup,2,MS Dhoni,38,45,3,1,,India,,False,51.37,84.44444444444444,38
+455234,2010-06-19,ODI,Pakistan,Rangiri Dambulla International Stadium,Asia Cup,2,MS Dhoni,56,71,2,1,bowled,India,,True,51.37,78.87323943661971,56
+455236,2010-06-22,ODI,Sri Lanka,Rangiri Dambulla International Stadium,Asia Cup,1,MS Dhoni,41,53,6,0,run out,India,,True,51.37,77.35849056603774,41
+455237,2010-06-24,ODI,Sri Lanka,Rangiri Dambulla International Stadium,Asia Cup,1,MS Dhoni,38,50,2,1,caught,India,,True,51.37,76.0,38
+456662,2010-08-10,ODI,New Zealand,Rangiri Dambulla International Stadium,Sri Lanka Triangular Series,2,MS Dhoni,2,9,0,0,run out,India,,True,51.37,22.22222222222222,2
+456663,2010-08-16,ODI,Sri Lanka,Rangiri Dambulla International Stadium,Sri Lanka Triangular Series,2,MS Dhoni,23,38,2,0,,India,,False,51.37,60.526315789473685,23
+456665,2010-08-25,ODI,New Zealand,Rangiri Dambulla International Stadium,Sri Lanka Triangular Series,1,MS Dhoni,38,75,3,0,caught,India,,True,51.37,50.66666666666667,38
+456666,2010-08-22,ODI,Sri Lanka,Rangiri Dambulla International Stadium,Sri Lanka Triangular Series,1,MS Dhoni,10,16,2,0,caught,India,,True,51.37,62.5,10
+456668,2010-08-28,ODI,Sri Lanka,Rangiri Dambulla International Stadium,Sri Lanka Triangular Series,2,MS Dhoni,67,100,5,1,bowled,India,,True,51.37,67.0,67
+463150,2011-01-12,ODI,South Africa,"Kingsmead, Durban",India in South Africa ODI Series,2,MS Dhoni,25,35,1,0,run out,India,,True,51.37,71.42857142857143,25
+463151,2011-01-15,ODI,South Africa,"Wanderers Stadium, Johannesburg",India in South Africa ODI Series,1,MS Dhoni,38,61,1,0,bowled,India,,True,51.37,62.295081967213115,38
+463152,2011-01-18,ODI,South Africa,"Newlands, Cape Town",India in South Africa ODI Series,2,MS Dhoni,5,12,1,0,caught,India,,True,51.37,41.66666666666667,5
+463153,2011-01-21,ODI,South Africa,"St George's Park, Port Elizabeth",India in South Africa ODI Series,2,MS Dhoni,2,8,0,0,caught,India,,True,51.37,25.0,2
+463154,2011-01-23,ODI,South Africa,"SuperSport Park, Centurion",India in South Africa ODI Series,2,MS Dhoni,5,10,1,0,caught,India,,True,51.37,50.0,5
+464529,2010-10-20,ODI,Australia,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Australia in India ODI Series,2,MS Dhoni,0,1,0,0,bowled,India,,True,51.37,0.0,0
+474477,2011-09-03,ODI,England,"Riverside Ground, Chester-le-Street",NatWest Series,1,MS Dhoni,33,36,2,0,caught,India,,True,51.37,91.66666666666666,33
+474478,2011-09-06,ODI,England,"The Rose Bowl, Southampton",NatWest Series,1,MS Dhoni,6,5,1,0,caught,India,,True,51.37,120.0,6
+474479,2011-09-09,ODI,England,The Oval,NatWest Series,1,MS Dhoni,69,103,5,0,caught,India,,True,51.37,66.99029126213593,69
+474480,2011-09-11,ODI,England,Lord's,NatWest Series,1,MS Dhoni,78,71,6,3,,India,,False,51.37,109.85915492957747,78
+474481,2011-09-16,ODI,England,"Sophia Gardens, Cardiff",NatWest Series,1,MS Dhoni,50,26,5,2,,India,,False,51.37,192.30769230769232,50
+518956,2012-02-05,ODI,Australia,Melbourne Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,29,38,1,0,caught,India,,True,51.37,76.31578947368422,29
+518957,2012-02-08,ODI,Sri Lanka,"WACA, Perth",Commonwealth Bank Series,2,MS Dhoni,4,5,1,0,caught,India,,True,51.37,80.0,4
+518959,2012-02-12,ODI,Australia,Adelaide Oval,Commonwealth Bank Series,2,MS Dhoni,44,58,0,1,,India,,False,51.37,75.86206896551724,44
+518960,2012-02-14,ODI,Sri Lanka,Adelaide Oval,Commonwealth Bank Series,2,MS Dhoni,58,69,3,1,,India,,False,51.37,84.05797101449275,58
+518962,2012-02-19,ODI,Australia,Brisbane Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,56,84,2,1,caught,India,,True,51.37,66.66666666666666,56
+518965,2012-02-26,ODI,Australia,Sydney Cricket Ground,Commonwealth Bank Series,2,MS Dhoni,14,49,0,0,lbw,India,,True,51.37,28.57142857142857,14
+521218,2011-10-14,ODI,England,"Rajiv Gandhi International Stadium, Uppal",England in India ODI Series,1,MS Dhoni,87,70,10,1,,India,,False,51.37,124.28571428571429,87
+521220,2011-10-20,ODI,England,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England in India ODI Series,2,MS Dhoni,35,31,3,0,,India,,False,51.37,112.90322580645163,35
+521221,2011-10-23,ODI,England,"Wankhede Stadium, Mumbai",England in India ODI Series,2,MS Dhoni,15,18,1,1,,India,,False,51.37,83.33333333333334,15
+521222,2011-10-25,ODI,England,"Eden Gardens, Kolkata",England in India ODI Series,1,MS Dhoni,75,69,3,4,,India,,False,51.37,108.69565217391303,75
+535795,2012-03-13,ODI,Sri Lanka,"Shere Bangla National Stadium, Mirpur",Asia Cup,1,MS Dhoni,46,26,6,1,,India,,False,51.37,176.9230769230769,46
+535797,2012-03-16,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",Asia Cup,1,MS Dhoni,21,11,2,0,,India,,False,51.37,190.9090909090909,21
+535798,2012-03-18,ODI,Pakistan,"Shere Bangla National Stadium, Mirpur",Asia Cup,2,MS Dhoni,4,1,1,0,,India,,False,51.37,400.0,4
+564781,2012-07-21,ODI,Sri Lanka,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",India in Sri Lanka ODI Series,1,MS Dhoni,35,29,3,1,caught,India,,True,51.37,120.6896551724138,35
+564782,2012-07-24,ODI,Sri Lanka,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",India in Sri Lanka ODI Series,1,MS Dhoni,11,16,2,0,caught,India,,True,51.37,68.75,11
+564783,2012-07-28,ODI,Sri Lanka,"R Premadasa Stadium, Colombo",India in Sri Lanka ODI Series,2,MS Dhoni,31,49,1,0,bowled,India,,True,51.37,63.26530612244898,31
+564785,2012-08-04,ODI,Sri Lanka,Pallekele International Cricket Stadium,India in Sri Lanka ODI Series,1,MS Dhoni,58,38,8,1,caught,India,,True,51.37,152.63157894736844,58
+565812,2013-01-11,ODI,England,"Saurashtra Cricket Association Stadium, Rajkot",England in India ODI Series,2,MS Dhoni,32,25,0,4,caught,India,,True,51.37,128.0,32
+565813,2013-01-15,ODI,England,"Nehru Stadium, Kochi",England in India ODI Series,1,MS Dhoni,72,66,7,2,caught,India,,True,51.37,109.09090909090908,72
+565814,2013-01-19,ODI,England,"JSCA International Stadium Complex, Ranchi",England in India ODI Series,2,MS Dhoni,10,12,2,0,,India,,False,51.37,83.33333333333334,10
+565815,2013-01-23,ODI,England,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England in India ODI Series,2,MS Dhoni,19,21,2,0,caught,India,,True,51.37,90.47619047619048,19
+565816,2013-01-27,ODI,England,"Himachal Pradesh Cricket Association Stadium, Dharamsala",England in India ODI Series,1,MS Dhoni,15,23,2,0,lbw,India,,True,51.37,65.21739130434783,15
+566948,2013-06-23,ODI,England,Edgbaston,ICC Champions Trophy,1,MS Dhoni,0,4,0,0,caught,India,,True,51.37,0.0,0
+578614,2013-06-06,ODI,South Africa,"Sophia Gardens, Cardiff",ICC Champions Trophy,1,MS Dhoni,27,26,3,0,caught,India,,True,51.37,103.84615384615385,27
+589308,2012-12-30,ODI,Pakistan,MA Chidambaram Stadium,Pakistan in India ODI Series,1,MS Dhoni,113,125,7,3,,India,,False,51.37,90.4,113
+589309,2013-01-03,ODI,Pakistan,"Eden Gardens, Kolkata",Pakistan in India ODI Series,2,MS Dhoni,54,89,4,1,,India,,False,51.37,60.67415730337079,54
+589310,2013-01-06,ODI,Pakistan,"Feroz Shah Kotla, Delhi",Pakistan in India ODI Series,1,MS Dhoni,36,55,1,3,caught,India,,True,51.37,65.45454545454545,36
+597924,2013-06-30,ODI,West Indies,Sabina Park,West Indies Tri-Nation Series,1,MS Dhoni,27,35,1,0,bowled,India,,True,51.37,77.14285714285715,27
+597929,2013-07-11,ODI,Sri Lanka,"Queen's Park Oval, Port of Spain, Trinidad",West Indies Tri-Nation Series,2,MS Dhoni,45,52,5,2,,India,,False,51.37,86.53846153846155,45
+647249,2013-10-13,ODI,Australia,"Maharashtra Cricket Association Stadium, Pune",Australia in India ODI Series,2,MS Dhoni,19,22,2,0,bowled,India,,True,51.37,86.36363636363636,19
+647253,2013-10-19,ODI,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Australia in India ODI Series,1,MS Dhoni,139,121,12,5,,India,,False,51.37,114.87603305785123,139
+647259,2013-10-30,ODI,Australia,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Australia in India ODI Series,2,MS Dhoni,25,23,2,0,,India,,False,51.37,108.69565217391303,25
+647261,2013-11-02,ODI,Australia,"M Chinnaswamy Stadium, Bangalore",Australia in India ODI Series,1,MS Dhoni,62,38,7,2,run out,India,,True,51.37,163.1578947368421,62
+648651,2013-12-05,ODI,South Africa,"Wanderers Stadium, Johannesburg",India in South Africa ODI Series,2,MS Dhoni,65,71,8,1,bowled,India,,True,51.37,91.54929577464789,65
+648653,2013-12-08,ODI,South Africa,"Kingsmead, Durban",India in South Africa ODI Series,2,MS Dhoni,19,31,0,0,caught,India,,True,51.37,61.29032258064516,19
+64914,2004-12-23,ODI,Bangladesh,Chittagong Stadium,India tour of Bangladesh,1,MS Dhoni,0,1,0,0,run out,India,,True,51.37,0.0,0
+64917,2004-12-27,ODI,Bangladesh,"Bangabandhu National Stadium, Dhaka",India tour of Bangladesh,1,MS Dhoni,7,2,0,1,,India,,False,51.37,350.0,7
+64939,2005-04-05,ODI,Pakistan,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",Pakistan tour of India,1,MS Dhoni,148,123,15,4,caught,India,,True,51.37,120.32520325203254,148
+64941,2005-04-12,ODI,Pakistan,"Sardar Patel Stadium, Motera, Ahmedabad",Pakistan tour of India,1,MS Dhoni,47,64,4,1,caught,India,,True,51.37,73.4375,47
+64942,2005-04-15,ODI,Pakistan,"Green Park, Kanpur",Pakistan tour of India,1,MS Dhoni,11,16,1,0,caught,India,,True,51.37,68.75,11
+64943,2005-04-17,ODI,Pakistan,"Feroz Shah Kotla, Delhi",Pakistan tour of India,2,MS Dhoni,24,38,2,0,caught,India,,True,51.37,63.1578947368421,24
+656405,2015-02-15,ODI,Pakistan,Adelaide Oval,ICC Cricket World Cup,1,MS Dhoni,18,13,1,1,caught,India,,True,51.37,138.46153846153845,18
+656423,2015-02-22,ODI,South Africa,Melbourne Cricket Ground,ICC Cricket World Cup,1,MS Dhoni,18,11,3,0,caught,India,,True,51.37,163.63636363636365,18
+656453,2015-03-06,ODI,West Indies,"WACA, Perth",ICC Cricket World Cup,2,MS Dhoni,45,56,3,1,,India,,False,51.37,80.35714285714286,45
+656475,2015-03-14,ODI,Zimbabwe,"Eden Park, Auckland",ICC Cricket World Cup,2,MS Dhoni,85,76,8,2,,India,,False,51.37,111.8421052631579,85
+656485,2015-03-19,ODI,Bangladesh,Melbourne Cricket Ground,ICC Cricket World Cup,1,MS Dhoni,6,11,0,0,caught,India,,True,51.37,54.54545454545454,6
+656493,2015-03-26,ODI,Australia,Sydney Cricket Ground,ICC Cricket World Cup,2,MS Dhoni,65,65,3,2,run out,India,,True,51.37,100.0,65
+667641,2014-01-19,ODI,New Zealand,"McLean Park, Napier",India in New Zealand ODI Series,2,MS Dhoni,40,46,2,2,caught,India,,True,51.37,86.95652173913044,40
+667643,2014-01-22,ODI,New Zealand,"Seddon Park, Hamilton",India in New Zealand ODI Series,2,MS Dhoni,56,44,7,1,caught,India,,True,51.37,127.27272727272727,56
+667645,2014-01-25,ODI,New Zealand,"Eden Park, Auckland",India in New Zealand ODI Series,2,MS Dhoni,50,60,2,3,caught,India,,True,51.37,83.33333333333334,50
+667647,2014-01-28,ODI,New Zealand,"Seddon Park, Hamilton",India in New Zealand ODI Series,1,MS Dhoni,79,73,6,3,,India,,False,51.37,108.21917808219179,79
+667649,2014-01-31,ODI,New Zealand,"Westpac Stadium, Wellington",India in New Zealand ODI Series,2,MS Dhoni,47,72,3,0,caught,India,,True,51.37,65.27777777777779,47
+667723,2014-08-27,ODI,England,"Sophia Gardens, Cardiff",India in England ODI Series,1,MS Dhoni,52,51,6,0,bowled,India,,True,51.37,101.96078431372548,52
+667729,2014-09-05,ODI,England,Headingley,India in England ODI Series,2,MS Dhoni,29,42,1,1,caught,India,,True,51.37,69.04761904761905,29
+676529,2013-11-21,ODI,West Indies,"Nehru Stadium, Kochi",West Indies in India ODI Series,2,MS Dhoni,13,7,3,0,,India,,False,51.37,185.71428571428572,13
+676531,2013-11-24,ODI,West Indies,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",West Indies in India ODI Series,1,MS Dhoni,51,40,3,4,,India,,False,51.37,127.49999999999999,51
+676533,2013-11-27,ODI,West Indies,"Green Park, Kanpur",West Indies in India ODI Series,2,MS Dhoni,23,23,3,0,,India,,False,51.37,100.0,23
+754749,2015-01-18,ODI,Australia,Melbourne Cricket Ground,Carlton Mid One-Day International Tri-Series,1,MS Dhoni,19,31,2,0,bowled,India,,True,51.37,61.29032258064516,19
+754753,2015-01-20,ODI,England,Brisbane Cricket Ground,Carlton Mid One-Day International Tri-Series,1,MS Dhoni,34,61,1,0,caught,India,,True,51.37,55.73770491803278,34
+754759,2015-01-30,ODI,England,"WACA, Perth",Carlton Mid One-Day International Tri-Series,1,MS Dhoni,17,32,3,0,lbw,India,,True,51.37,53.125,17
+770121,2014-10-08,ODI,West Indies,"Nehru Stadium, Kochi",West Indies in India ODI Series,2,MS Dhoni,8,21,0,0,bowled,India,,True,51.37,38.095238095238095,8
+770123,2014-10-11,ODI,West Indies,"Feroz Shah Kotla, Delhi",West Indies in India ODI Series,1,MS Dhoni,51,40,5,1,,India,,False,51.37,127.49999999999999,51
+770127,2014-10-17,ODI,West Indies,"Himachal Pradesh Cricket Association Stadium, Dharamsala",West Indies in India ODI Series,1,MS Dhoni,6,5,0,0,run out,India,,True,51.37,120.0,6
+870731,2015-06-18,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh ODI Series,2,MS Dhoni,5,7,0,0,caught,India,,True,51.37,71.42857142857143,5
+870733,2015-06-21,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh ODI Series,1,MS Dhoni,47,75,3,0,caught,India,,True,51.37,62.66666666666667,47
+870735,2015-06-24,ODI,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh ODI Series,1,MS Dhoni,69,77,6,1,caught,India,,True,51.37,89.6103896103896,69
+895807,2016-01-12,ODI,Australia,"WACA, Perth",India in Australia ODI Series,1,MS Dhoni,18,13,1,1,caught,India,,True,51.37,138.46153846153845,18
+895809,2016-01-15,ODI,Australia,Brisbane Cricket Ground,India in Australia ODI Series,1,MS Dhoni,11,10,0,0,caught,India,,True,51.37,110.00000000000001,11
+895811,2016-01-17,ODI,Australia,Melbourne Cricket Ground,India in Australia ODI Series,1,MS Dhoni,23,9,2,2,caught,India,,True,51.37,255.55555555555554,23
+895813,2016-01-20,ODI,Australia,"Manuka Oval, Canberra",India in Australia ODI Series,2,MS Dhoni,0,3,0,0,caught,India,,True,51.37,0.0,0
+895815,2016-01-23,ODI,Australia,Sydney Cricket Ground,India in Australia ODI Series,2,MS Dhoni,34,42,1,1,caught,India,,True,51.37,80.95238095238095,34
+903593,2015-10-11,ODI,South Africa,"Green Park, Kanpur",South Africa in India ODI Series,2,MS Dhoni,31,30,1,0,caught and bowled,India,,True,51.37,103.33333333333334,31
+903595,2015-10-14,ODI,South Africa,"Holkar Cricket Stadium, Indore",South Africa in India ODI Series,1,MS Dhoni,92,86,7,4,,India,,False,51.37,106.9767441860465,92
+903597,2015-10-18,ODI,South Africa,"Saurashtra Cricket Association Stadium, Rajkot",South Africa in India ODI Series,2,MS Dhoni,47,61,5,0,caught,India,,True,51.37,77.04918032786885,47
+903599,2015-10-22,ODI,South Africa,MA Chidambaram Stadium,South Africa in India ODI Series,1,MS Dhoni,15,16,1,0,caught,India,,True,51.37,93.75,15
+903601,2015-10-25,ODI,South Africa,"Wankhede Stadium, Mumbai",South Africa in India ODI Series,2,MS Dhoni,27,29,3,0,bowled,India,,True,51.37,93.10344827586206,27
+1007655,2016-06-18,T20I,Zimbabwe,Harare Sports Club,India in Zimbabwe T20I Series,2,MS Dhoni,19,17,1,0,,India,,False,36.83720930232558,111.76470588235294,19
+1007659,2016-06-22,T20I,Zimbabwe,Harare Sports Club,India in Zimbabwe T20I Series,1,MS Dhoni,9,13,1,0,bowled,India,,True,36.83720930232558,69.23076923076923,9
+1034825,2017-01-26,T20I,England,"Green Park, Kanpur",England in India T20I Series,1,MS Dhoni,36,27,3,0,,India,,False,36.83720930232558,133.33333333333331,36
+1034827,2017-01-29,T20I,England,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",England in India T20I Series,1,MS Dhoni,5,7,0,0,bowled,India,,True,36.83720930232558,71.42857142857143,5
+1034829,2017-02-01,T20I,England,"M Chinnaswamy Stadium, Bengaluru",England in India T20I Series,1,MS Dhoni,56,36,5,2,caught,India,,True,36.83720930232558,155.55555555555557,56
+1041615,2016-08-27,T20I,West Indies,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",West Indies v India T20I Series,2,MS Dhoni,43,25,2,2,caught,India,,True,36.83720930232558,172.0,43
+1098211,2017-07-09,T20I,West Indies,Sabina Park,T20I,1,MS Dhoni,2,3,0,0,caught,India,,True,36.83720930232558,66.66666666666666,2
+1109610,2017-09-06,T20I,Sri Lanka,"R Premadasa Stadium, Colombo",India tour of Sri Lanka,2,MS Dhoni,1,1,0,0,,India,,False,36.83720930232558,100.0,1
+1119502,2017-10-10,T20I,Australia,"Barsapara Cricket Stadium, Guwahati",Australia tour of India,1,MS Dhoni,13,16,1,0,stumped,India,,True,36.83720930232558,81.25,13
+1119544,2018-07-06,T20I,England,"Sophia Gardens, Cardiff",India tour of Ireland and England,1,MS Dhoni,32,24,5,0,,India,,False,36.83720930232558,133.33333333333331,32
+1120093,2017-11-01,T20I,New Zealand,"Feroz Shah Kotla, Delhi",New Zealand tour of India,1,MS Dhoni,7,2,0,1,,India,,False,36.83720930232558,350.0,7
+1120094,2017-11-04,T20I,New Zealand,"Saurashtra Cricket Association Stadium, Rajkot",New Zealand tour of India,2,MS Dhoni,49,37,2,3,caught,India,,True,36.83720930232558,132.43243243243242,49
+1122285,2018-02-18,T20I,South Africa,"Wanderers Stadium, Johannesburg",India tour of South Africa,1,MS Dhoni,16,11,2,0,bowled,India,,True,36.83720930232558,145.45454545454547,16
+1122286,2018-02-21,T20I,South Africa,"SuperSport Park, Centurion",India tour of South Africa,1,MS Dhoni,52,28,4,3,,India,,False,36.83720930232558,185.71428571428572,52
+1122287,2018-02-24,T20I,South Africa,"Newlands, Cape Town",India tour of South Africa,1,MS Dhoni,12,11,1,0,caught,India,,True,36.83720930232558,109.09090909090908,12
+1122729,2017-12-20,T20I,Sri Lanka,"Barabati Stadium, Cuttack",Sri Lanka tour of India,1,MS Dhoni,39,22,4,1,,India,,False,36.83720930232558,177.27272727272728,39
+1122730,2017-12-22,T20I,Sri Lanka,"Holkar Cricket Stadium, Indore",Sri Lanka tour of India,1,MS Dhoni,28,21,2,2,bowled,India,,True,36.83720930232558,133.33333333333331,28
+1122731,2017-12-24,T20I,Sri Lanka,"Wankhede Stadium, Mumbai",Sri Lanka tour of India,2,MS Dhoni,16,10,2,0,,India,,False,36.83720930232558,160.0,16
+1140992,2018-06-27,T20I,Ireland,"Malahide Cricket Ground, Dublin",India tour of Ireland and England,1,MS Dhoni,11,5,1,1,caught,India,,True,36.83720930232558,220.00000000000003,11
+1153696,2019-02-06,T20I,New Zealand,"Westpac Stadium, Wellington",India tour of New Zealand,2,MS Dhoni,39,31,5,1,caught,India,,True,36.83720930232558,125.80645161290323,39
+1153697,2019-02-08,T20I,New Zealand,"Eden Park, Auckland",India tour of New Zealand,2,MS Dhoni,20,17,1,0,,India,,False,36.83720930232558,117.64705882352942,20
+1153698,2019-02-10,T20I,New Zealand,"Seddon Park, Hamilton",India tour of New Zealand,2,MS Dhoni,2,4,0,0,caught,India,,True,36.83720930232558,50.0,2
+1168247,2019-02-24,T20I,Australia,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Australia tour of India,1,MS Dhoni,29,37,0,1,,India,,False,36.83720930232558,78.37837837837837,29
+1168248,2019-02-27,T20I,Australia,"M Chinnaswamy Stadium, Bengaluru",Australia tour of India,1,MS Dhoni,40,23,3,3,caught,India,,True,36.83720930232558,173.91304347826087,40
+255954,2006-12-01,T20I,South Africa,"Wanderers Stadium, Johannesburg",T20I,2,MS Dhoni,0,2,0,0,bowled,India,,True,36.83720930232558,0.0,0
+287862,2007-09-14,T20I,Pakistan,"Kingsmead, Durban",ICC World Twenty20,1,MS Dhoni,33,31,3,1,caught,India,,True,36.83720930232558,106.4516129032258,33
+287865,2007-09-16,T20I,New Zealand,"Wanderers Stadium, Johannesburg",ICC World Twenty20,2,MS Dhoni,24,20,2,0,run out,India,,True,36.83720930232558,120.0,24
+287873,2007-09-19,T20I,England,"Kingsmead, Durban",ICC World Twenty20,1,MS Dhoni,10,8,0,0,,India,,False,36.83720930232558,125.0,10
+287876,2007-09-20,T20I,South Africa,"Kingsmead, Durban",ICC World Twenty20,1,MS Dhoni,45,33,4,1,run out,India,,True,36.83720930232558,136.36363636363635,45
+287878,2007-09-22,T20I,Australia,"Kingsmead, Durban",ICC World Twenty20,1,MS Dhoni,36,18,4,1,run out,India,,True,36.83720930232558,200.0,36
+287879,2007-09-24,T20I,Pakistan,"Wanderers Stadium, Johannesburg",ICC World Twenty20,1,MS Dhoni,6,10,0,0,bowled,India,,True,36.83720930232558,60.0,6
+291356,2008-02-01,T20I,Australia,Melbourne Cricket Ground,T20I,1,MS Dhoni,9,27,0,0,caught,India,,True,36.83720930232558,33.33333333333333,9
+297800,2007-10-20,T20I,Australia,"Brabourne Stadium, Mumbai",T20I,2,MS Dhoni,9,5,0,1,,India,,False,36.83720930232558,180.0,9
+355994,2009-06-06,T20I,Bangladesh,Trent Bridge,ICC World Twenty20,1,MS Dhoni,26,21,0,1,bowled,India,,True,36.83720930232558,123.80952380952381,26
+356001,2009-06-10,T20I,Ireland,Trent Bridge,ICC World Twenty20,2,MS Dhoni,14,13,1,0,caught,India,,True,36.83720930232558,107.6923076923077,14
+356006,2009-06-12,T20I,West Indies,Lord's,ICC World Twenty20,1,MS Dhoni,11,23,0,0,caught,India,,True,36.83720930232558,47.82608695652174,11
+356010,2009-06-14,T20I,England,Lord's,ICC World Twenty20,2,MS Dhoni,30,20,3,0,,India,,False,36.83720930232558,150.0,30
+356014,2009-06-16,T20I,South Africa,Trent Bridge,ICC World Twenty20,2,MS Dhoni,5,12,0,0,run out,India,,True,36.83720930232558,41.66666666666667,5
+366622,2009-02-27,T20I,New Zealand,"Westpac Stadium, Wellington",India in New Zealand T20I Series,1,MS Dhoni,28,30,2,0,,India,,False,36.83720930232558,93.33333333333333,28
+386494,2009-02-25,T20I,New Zealand,"AMI Stadium, Christchurch",India in New Zealand T20I Series,1,MS Dhoni,2,6,0,0,bowled,India,,True,36.83720930232558,33.33333333333333,2
+386535,2009-02-10,T20I,Sri Lanka,"R Premadasa Stadium, Colombo",T20I,2,MS Dhoni,13,17,1,0,bowled,India,,True,36.83720930232558,76.47058823529412,13
+412682,2010-05-02,T20I,South Africa,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Twenty20,1,MS Dhoni,16,6,1,1,,India,,False,36.83720930232558,266.66666666666663,16
+412691,2010-05-07,T20I,Australia,Kensington Oval,ICC World Twenty20,2,MS Dhoni,2,8,0,0,caught,India,,True,36.83720930232558,25.0,2
+412695,2010-05-09,T20I,West Indies,Kensington Oval,ICC World Twenty20,2,MS Dhoni,29,18,2,2,run out,India,,True,36.83720930232558,161.11111111111111,29
+412699,2010-05-11,T20I,Sri Lanka,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Twenty20,1,MS Dhoni,23,19,0,1,,India,,False,36.83720930232558,121.05263157894737,23
+430884,2009-12-09,T20I,Sri Lanka,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Sri Lanka in India T20I Series,2,MS Dhoni,9,12,0,0,caught,India,,True,36.83720930232558,75.0,9
+430885,2009-12-12,T20I,Sri Lanka,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Sri Lanka in India T20I Series,2,MS Dhoni,46,28,3,2,bowled,India,,True,36.83720930232558,164.28571428571428,46
+463149,2011-01-09,T20I,South Africa,"Moses Mabhida Stadium, Durban",T20I,1,MS Dhoni,10,11,0,0,,India,,False,36.83720930232558,90.9090909090909,10
+474476,2011-08-31,T20I,England,Old Trafford,T20I,1,MS Dhoni,8,8,1,0,caught,India,,True,36.83720930232558,100.0,8
+518954,2012-02-01,T20I,Australia,"ANZ Stadium, Sydney",India in Australia T20I Series,2,MS Dhoni,48,43,1,3,,India,,False,36.83720930232558,111.62790697674419,48
+518955,2012-02-03,T20I,Australia,Melbourne Cricket Ground,India in Australia T20I Series,2,MS Dhoni,21,18,2,0,,India,,False,36.83720930232558,116.66666666666667,21
+521217,2011-10-29,T20I,England,"Eden Gardens, Kolkata",T20I,1,MS Dhoni,21,26,0,1,run out,India,,True,36.83720930232558,80.76923076923077,21
+533281,2012-09-23,T20I,England,"R Premadasa Stadium, Colombo",ICC World Twenty20,1,MS Dhoni,9,8,1,0,caught,India,,True,36.83720930232558,112.5,9
+533287,2012-09-28,T20I,Australia,"R Premadasa Stadium, Colombo",ICC World Twenty20,1,MS Dhoni,15,21,2,0,caught,India,,True,36.83720930232558,71.42857142857143,15
+533295,2012-10-02,T20I,South Africa,"R Premadasa Stadium, Colombo",ICC World Twenty20,1,MS Dhoni,23,13,3,0,,India,,False,36.83720930232558,176.9230769230769,23
+564786,2012-08-07,T20I,Sri Lanka,Pallekele International Cricket Stadium,T20I,1,MS Dhoni,16,14,2,0,,India,,False,36.83720930232558,114.28571428571428,16
+565810,2012-12-20,T20I,England,"Subrata Roy Sahara Stadium, Pune",England in India T20I Series,2,MS Dhoni,24,21,2,0,,India,,False,36.83720930232558,114.28571428571428,24
+565811,2012-12-22,T20I,England,"Wankhede Stadium, Mumbai",England in India T20I Series,1,MS Dhoni,38,18,3,2,caught,India,,True,36.83720930232558,211.11111111111111,38
+565820,2012-09-11,T20I,New Zealand,MA Chidambaram Stadium,New Zealand in India T20I Series,2,MS Dhoni,22,23,2,0,,India,,False,36.83720930232558,95.65217391304348,22
+589306,2012-12-25,T20I,Pakistan,"M Chinnaswamy Stadium, Bangalore",Pakistan in India T20I Series,1,MS Dhoni,1,2,0,0,bowled,India,,True,36.83720930232558,50.0,1
+589307,2012-12-28,T20I,Pakistan,"Sardar Patel Stadium, Motera, Ahmedabad",Pakistan in India T20I Series,1,MS Dhoni,33,23,4,0,bowled,India,,True,36.83720930232558,143.47826086956522,33
+647247,2013-10-10,T20I,Australia,"Saurashtra Cricket Association Stadium, Rajkot",T20I,2,MS Dhoni,24,21,2,0,,India,,False,36.83720930232558,114.28571428571428,24
+667731,2014-09-07,T20I,England,Edgbaston,T20I,2,MS Dhoni,27,18,2,1,,India,,False,36.83720930232558,150.0,27
+682943,2014-03-28,T20I,Bangladesh,"Shere Bangla National Stadium, Mirpur",World T20,2,MS Dhoni,22,12,1,2,,India,,False,36.83720930232558,183.33333333333331,22
+682951,2014-03-30,T20I,Australia,"Shere Bangla National Stadium, Mirpur",World T20,1,MS Dhoni,24,20,1,1,bowled,India,,True,36.83720930232558,120.0,24
+682963,2014-04-04,T20I,South Africa,"Shere Bangla National Stadium, Mirpur",World T20,2,MS Dhoni,0,1,0,0,,India,,False,36.83720930232558,0.0,0
+682965,2014-04-06,T20I,Sri Lanka,"Shere Bangla National Stadium, Mirpur",World T20,1,MS Dhoni,4,7,0,0,,India,,False,36.83720930232558,57.14285714285714,4
+895817,2016-01-26,T20I,Australia,Adelaide Oval,India in Australia T20I Series,1,MS Dhoni,11,3,1,1,,India,,False,36.83720930232558,366.66666666666663,11
+895819,2016-01-29,T20I,Australia,Melbourne Cricket Ground,India in Australia T20I Series,1,MS Dhoni,14,9,2,0,caught,India,,True,36.83720930232558,155.55555555555557,14
+903587,2015-10-02,T20I,South Africa,"Himachal Pradesh Cricket Association Stadium, Dharamsala",South Africa in India T20I Series,1,MS Dhoni,20,12,2,1,,India,,False,36.83720930232558,166.66666666666669,20
+903589,2015-10-05,T20I,South Africa,"Barabati Stadium, Cuttack",South Africa in India T20I Series,1,MS Dhoni,5,8,0,0,caught,India,,True,36.83720930232558,62.5,5
+951329,2016-03-15,T20I,New Zealand,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",World T20,2,MS Dhoni,30,30,1,1,caught,India,,True,36.83720930232558,100.0,30
+951341,2016-03-19,T20I,Pakistan,"Eden Gardens, Kolkata",World T20,2,MS Dhoni,13,9,0,1,,India,,False,36.83720930232558,144.44444444444443,13
+951353,2016-03-23,T20I,Bangladesh,"M Chinnaswamy Stadium, Bengaluru",World T20,1,MS Dhoni,13,12,1,0,,India,,False,36.83720930232558,108.33333333333333,13
+951363,2016-03-27,T20I,Australia,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",World T20,2,MS Dhoni,18,10,3,0,,India,,False,36.83720930232558,180.0,18
+951371,2016-03-31,T20I,West Indies,"Wankhede Stadium, Mumbai",World T20,1,MS Dhoni,15,9,1,0,,India,,False,36.83720930232558,166.66666666666669,15
+963697,2016-02-09,T20I,Sri Lanka,"Maharashtra Cricket Association Stadium, Pune",Sri Lanka in India T20I Series,1,MS Dhoni,2,2,0,0,caught,India,,True,36.83720930232558,100.0,2
+963699,2016-02-12,T20I,Sri Lanka,"JSCA International Stadium Complex, Ranchi",Sri Lanka in India T20I Series,1,MS Dhoni,9,5,1,0,,India,,False,36.83720930232558,180.0,9
+966745,2016-02-24,T20I,Bangladesh,"Shere Bangla National Stadium, Mirpur",Asia Cup,1,MS Dhoni,8,2,0,1,,India,,False,36.83720930232558,400.0,8
+966751,2016-02-27,T20I,Pakistan,"Shere Bangla National Stadium, Mirpur",Asia Cup,2,MS Dhoni,7,3,1,0,,India,,False,36.83720930232558,233.33333333333334,7
+966757,2016-03-01,T20I,Sri Lanka,"Shere Bangla National Stadium, Mirpur",Asia Cup,2,MS Dhoni,7,4,0,1,,India,,False,36.83720930232558,175.0,7
+966765,2016-03-06,T20I,Bangladesh,"Shere Bangla National Stadium, Mirpur",Asia Cup,2,MS Dhoni,20,6,1,2,,India,,False,36.83720930232558,333.33333333333337,20
+226363,2005-12-18,Test,Sri Lanka,"Sardar Patel Stadium, Motera, Ahmedabad",Sri Lanka tour of India,1,MS Dhoni,49,62,7,0,lbw,India,,True,38.07258064516129,79.03225806451613,49
+226363,2005-12-18,Test,Sri Lanka,"Sardar Patel Stadium, Motera, Ahmedabad",Sri Lanka tour of India,3,MS Dhoni,14,20,1,0,lbw,India,,True,38.07258064516129,70.0,14
+233797,2006-01-21,Test,Pakistan,"Iqbal Stadium, Faisalabad",India tour of Pakistan,2,MS Dhoni,148,153,19,4,stumped,India,,True,38.07258064516129,96.73202614379085,148
+234783,2006-01-29,Test,Pakistan,"National Stadium, Karachi",India tour of Pakistan,2,MS Dhoni,13,13,3,0,caught,India,,True,38.07258064516129,100.0,13
+234783,2006-01-29,Test,Pakistan,"National Stadium, Karachi",India tour of Pakistan,4,MS Dhoni,18,35,4,0,caught,India,,True,38.07258064516129,51.42857142857142,18
+238186,2006-03-09,Test,England,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England tour of India,2,MS Dhoni,16,22,3,0,caught,India,,True,38.07258064516129,72.72727272727273,16
+239025,2006-03-01,Test,England,"Vidarbha Cricket Association Ground, Nagpur",England tour of India,2,MS Dhoni,5,10,1,0,caught,India,,True,38.07258064516129,50.0,5
+239025,2006-03-01,Test,England,"Vidarbha Cricket Association Ground, Nagpur",England tour of India,4,MS Dhoni,16,21,1,0,caught,India,,True,38.07258064516129,76.19047619047619,16
+239920,2006-06-02,Test,West Indies,"Antigua Recreation Ground, St John's",India tour of West Indies,1,MS Dhoni,19,27,2,0,caught,India,,True,38.07258064516129,70.37037037037037,19
+239920,2006-06-02,Test,West Indies,"Antigua Recreation Ground, St John's",India tour of West Indies,3,MS Dhoni,69,52,4,6,caught,India,,True,38.07258064516129,132.69230769230768,69
+239921,2006-06-10,Test,West Indies,"Beausejour Stadium, Gros Islet, St Lucia",India tour of West Indies,1,MS Dhoni,9,34,0,0,caught,India,,True,38.07258064516129,26.47058823529412,9
+239922,2006-06-22,Test,West Indies,"Warner Park, St Kitts",India tour of West Indies,2,MS Dhoni,29,56,5,0,lbw,India,,True,38.07258064516129,51.78571428571429,29
+239922,2006-06-22,Test,West Indies,"Warner Park, St Kitts",India tour of West Indies,4,MS Dhoni,20,32,0,2,caught,India,,True,38.07258064516129,62.5,20
+239923,2006-06-30,Test,West Indies,Sabina Park,India tour of West Indies,1,MS Dhoni,3,4,0,0,caught,India,,True,38.07258064516129,75.0,3
+239923,2006-06-30,Test,West Indies,Sabina Park,India tour of West Indies,3,MS Dhoni,19,39,4,0,bowled,India,,True,38.07258064516129,48.717948717948715,19
+249215,2006-12-15,Test,South Africa,"Wanderers Stadium, Johannesburg",India tour of South Africa,1,MS Dhoni,5,20,0,0,caught,India,,True,38.07258064516129,25.0,5
+249215,2006-12-15,Test,South Africa,"Wanderers Stadium, Johannesburg",India tour of South Africa,3,MS Dhoni,18,25,3,0,caught,India,,True,38.07258064516129,72.0,18
+249216,2006-12-26,Test,South Africa,"Kingsmead, Durban",India tour of South Africa,2,MS Dhoni,34,39,7,0,caught,India,,True,38.07258064516129,87.17948717948718,34
+249216,2006-12-26,Test,South Africa,"Kingsmead, Durban",India tour of South Africa,4,MS Dhoni,47,67,10,0,caught,India,,True,38.07258064516129,70.1492537313433,47
+258468,2007-07-19,Test,England,Lord's,"India tour of Ireland, England and Scotland",2,MS Dhoni,0,5,0,0,caught,India,,True,38.07258064516129,0.0,0
+258468,2007-07-19,Test,England,Lord's,"India tour of Ireland, England and Scotland",4,MS Dhoni,76,159,10,0,,India,,False,38.07258064516129,47.79874213836478,76
+258469,2007-07-27,Test,England,Trent Bridge,"India tour of Ireland, England and Scotland",2,MS Dhoni,5,6,1,0,caught,India,,True,38.07258064516129,83.33333333333334,5
+258470,2007-08-09,Test,England,The Oval,"India tour of Ireland, England and Scotland",1,MS Dhoni,92,81,9,4,caught,India,,True,38.07258064516129,113.58024691358024,92
+258470,2007-08-09,Test,England,The Oval,"India tour of Ireland, England and Scotland",3,MS Dhoni,36,64,4,0,caught,India,,True,38.07258064516129,56.25,36
+282691,2007-05-18,Test,Bangladesh,"Bir Shrestha Shahid Ruhul Amin Stadium, Chittagong",India tour of Bangladesh,1,MS Dhoni,36,38,6,0,caught,India,,True,38.07258064516129,94.73684210526315,36
+282691,2007-05-18,Test,Bangladesh,"Bir Shrestha Shahid Ruhul Amin Stadium, Chittagong",India tour of Bangladesh,3,MS Dhoni,17,17,1,1,,India,,False,38.07258064516129,100.0,17
+282692,2007-05-25,Test,Bangladesh,"Shere Bangla National Stadium, Mirpur",India tour of Bangladesh,1,MS Dhoni,51,50,3,4,,India,,False,38.07258064516129,102.0,51
+291351,2007-12-26,Test,Australia,Melbourne Cricket Ground,India tour of Australia,2,MS Dhoni,0,2,0,0,lbw,India,,True,38.07258064516129,0.0,0
+291351,2007-12-26,Test,Australia,Melbourne Cricket Ground,India tour of Australia,4,MS Dhoni,11,32,2,0,caught,India,,True,38.07258064516129,34.375,11
+291352,2008-01-02,Test,Australia,Sydney Cricket Ground,Border-Gavaskar Trophy,2,MS Dhoni,2,13,0,0,caught,India,,True,38.07258064516129,15.384615384615385,2
+291352,2008-01-02,Test,Australia,Sydney Cricket Ground,Border-Gavaskar Trophy,4,MS Dhoni,35,82,6,0,lbw,India,,True,38.07258064516129,42.68292682926829,35
+291353,2008-01-16,Test,Australia,"WACA, Perth",Border-Gavaskar Trophy,1,MS Dhoni,19,52,2,0,lbw,India,,True,38.07258064516129,36.53846153846153,19
+291353,2008-01-16,Test,Australia,"WACA, Perth",Border-Gavaskar Trophy,3,MS Dhoni,38,87,2,2,caught,India,,True,38.07258064516129,43.67816091954023,38
+291354,2008-01-24,Test,Australia,Adelaide Oval,Border-Gavaskar Trophy,1,MS Dhoni,16,64,1,0,caught,India,,True,38.07258064516129,25.0,16
+291354,2008-01-24,Test,Australia,Adelaide Oval,Border-Gavaskar Trophy,3,MS Dhoni,20,44,3,0,caught,India,,True,38.07258064516129,45.45454545454545,20
+297806,2007-11-22,Test,Pakistan,"Feroz Shah Kotla, Delhi",Pakistan tour of India,2,MS Dhoni,57,93,8,0,caught,India,,True,38.07258064516129,61.29032258064516,57
+297807,2007-11-30,Test,Pakistan,"Eden Gardens, Kolkata",Pakistan tour of India,1,MS Dhoni,50,82,6,1,,India,,False,38.07258064516129,60.97560975609756,50
+297807,2007-11-30,Test,Pakistan,"Eden Gardens, Kolkata",Pakistan tour of India,3,MS Dhoni,37,61,2,0,bowled,India,,True,38.07258064516129,60.65573770491803,37
+332911,2008-03-26,Test,South Africa,MA Chidambaram Stadium,South Africa in India Test Series,2,MS Dhoni,16,33,2,0,caught,India,,True,38.07258064516129,48.484848484848484,16
+332912,2008-04-03,Test,South Africa,"Sardar Patel Stadium, Motera, Ahmedabad",South Africa in India Test Series,1,MS Dhoni,14,22,3,0,caught,India,,True,38.07258064516129,63.63636363636363,14
+332912,2008-04-03,Test,South Africa,"Sardar Patel Stadium, Motera, Ahmedabad",South Africa in India Test Series,3,MS Dhoni,52,132,5,0,caught,India,,True,38.07258064516129,39.39393939393939,52
+332913,2008-04-11,Test,South Africa,"Green Park, Kanpur",South Africa in India Test Series,2,MS Dhoni,32,54,5,0,stumped,India,,True,38.07258064516129,59.25925925925925,32
+345669,2008-10-09,Test,Australia,"M Chinnaswamy Stadium, Bangalore",Border-Gavaskar Trophy,2,MS Dhoni,9,51,0,0,bowled,India,,True,38.07258064516129,17.647058823529413,9
+345670,2008-10-17,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,1,MS Dhoni,92,124,8,4,lbw,India,,True,38.07258064516129,74.19354838709677,92
+345670,2008-10-17,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,3,MS Dhoni,68,84,3,1,,India,,False,38.07258064516129,80.95238095238095,68
+345671,2008-10-29,Test,Australia,"Feroz Shah Kotla, Delhi",Border-Gavaskar Trophy,1,MS Dhoni,27,29,4,1,caught,India,,True,38.07258064516129,93.10344827586206,27
+345672,2008-11-06,Test,Australia,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Border-Gavaskar Trophy,1,MS Dhoni,56,97,4,0,bowled,India,,True,38.07258064516129,57.73195876288659,56
+345672,2008-11-06,Test,Australia,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Border-Gavaskar Trophy,3,MS Dhoni,55,81,4,0,caught,India,,True,38.07258064516129,67.90123456790124,55
+361050,2008-12-11,Test,England,MA Chidambaram Stadium,England in India Test Series,2,MS Dhoni,53,82,5,0,caught,India,,True,38.07258064516129,64.63414634146342,53
+361051,2008-12-19,Test,England,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England in India Test Series,1,MS Dhoni,29,73,3,0,caught,India,,True,38.07258064516129,39.726027397260275,29
+361051,2008-12-19,Test,England,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England in India Test Series,3,MS Dhoni,0,2,0,0,caught and bowled,India,,True,38.07258064516129,0.0,0
+366628,2009-03-18,Test,New Zealand,"Seddon Park, Hamilton",India in New Zealand Test Series,2,MS Dhoni,47,123,7,0,caught,India,,True,38.07258064516129,38.21138211382114,47
+366629,2009-04-03,Test,New Zealand,"Basin Reserve, Wellington",India in New Zealand Test Series,1,MS Dhoni,52,89,6,1,caught,India,,True,38.07258064516129,58.42696629213483,52
+366629,2009-04-03,Test,New Zealand,"Basin Reserve, Wellington",India in New Zealand Test Series,3,MS Dhoni,56,83,8,0,,India,,False,38.07258064516129,67.46987951807229,56
+430881,2009-11-16,Test,Sri Lanka,"Sardar Patel Stadium, Motera, Ahmedabad",Sri Lanka in India Test Series,1,MS Dhoni,110,159,10,1,caught,India,,True,38.07258064516129,69.18238993710692,110
+430882,2009-11-24,Test,Sri Lanka,"Green Park, Kanpur",Sri Lanka in India Test Series,1,MS Dhoni,4,15,0,0,bowled,India,,True,38.07258064516129,26.666666666666668,4
+430883,2009-12-02,Test,Sri Lanka,"Brabourne Stadium, Mumbai",Sri Lanka in India Test Series,2,MS Dhoni,100,154,3,6,,India,,False,38.07258064516129,64.93506493506493,100
+434257,2010-01-24,Test,Bangladesh,"Shere Bangla National Stadium, Mirpur",India in Bangladesh Test Series,2,MS Dhoni,89,167,9,2,stumped,India,,True,38.07258064516129,53.293413173652695,89
+441825,2010-02-06,Test,South Africa,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",South Africa in India Test Series,2,MS Dhoni,6,29,1,0,caught,India,,True,38.07258064516129,20.689655172413794,6
+441825,2010-02-06,Test,South Africa,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",South Africa in India Test Series,3,MS Dhoni,25,112,3,0,caught,India,,True,38.07258064516129,22.321428571428573,25
+441826,2010-02-14,Test,South Africa,"Eden Gardens, Kolkata",South Africa in India Test Series,2,MS Dhoni,132,187,12,3,,India,,False,38.07258064516129,70.58823529411765,132
+456669,2010-07-18,Test,Sri Lanka,Galle International Stadium,India in Sri Lanka Test Series,2,MS Dhoni,33,47,4,0,bowled,India,,True,38.07258064516129,70.2127659574468,33
+456669,2010-07-18,Test,Sri Lanka,Galle International Stadium,India in Sri Lanka Test Series,3,MS Dhoni,4,5,1,0,bowled,India,,True,38.07258064516129,80.0,4
+456670,2010-07-26,Test,Sri Lanka,Sinhalese Sports Club Ground,India in Sri Lanka Test Series,2,MS Dhoni,76,138,7,0,caught and bowled,India,,True,38.07258064516129,55.072463768115945,76
+456671,2010-08-03,Test,Sri Lanka,"P Saravanamuttu Stadium, Colombo",India in Sri Lanka Test Series,2,MS Dhoni,15,30,1,0,caught,India,,True,38.07258064516129,50.0,15
+463146,2010-12-16,Test,South Africa,"SuperSport Park, Centurion",India in South Africa Test Series,1,MS Dhoni,33,50,2,2,lbw,India,,True,38.07258064516129,66.0,33
+463146,2010-12-16,Test,South Africa,"SuperSport Park, Centurion",India in South Africa Test Series,3,MS Dhoni,90,106,14,0,caught,India,,True,38.07258064516129,84.90566037735849,90
+463147,2010-12-26,Test,South Africa,"Kingsmead, Durban",India in South Africa Test Series,1,MS Dhoni,35,57,3,1,caught,India,,True,38.07258064516129,61.40350877192983,35
+463147,2010-12-26,Test,South Africa,"Kingsmead, Durban",India in South Africa Test Series,3,MS Dhoni,21,35,4,0,caught,India,,True,38.07258064516129,60.0,21
+463148,2011-01-02,Test,South Africa,"Newlands, Cape Town",India in South Africa Test Series,2,MS Dhoni,0,3,0,0,caught,India,,True,38.07258064516129,0.0,0
+464526,2010-10-01,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,2,MS Dhoni,14,28,1,1,caught,India,,True,38.07258064516129,50.0,14
+464526,2010-10-01,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,4,MS Dhoni,2,14,0,0,run out,India,,True,38.07258064516129,14.285714285714285,2
+464527,2010-10-09,Test,Australia,"M Chinnaswamy Stadium, Bangalore",Border-Gavaskar Trophy,2,MS Dhoni,30,87,3,0,caught,India,,True,38.07258064516129,34.48275862068966,30
+464531,2010-11-04,Test,New Zealand,"Sardar Patel Stadium, Motera, Ahmedabad",New Zealand in India Test Series,1,MS Dhoni,10,9,0,1,caught,India,,True,38.07258064516129,111.11111111111111,10
+464531,2010-11-04,Test,New Zealand,"Sardar Patel Stadium, Motera, Ahmedabad",New Zealand in India Test Series,3,MS Dhoni,22,72,1,0,bowled,India,,True,38.07258064516129,30.555555555555557,22
+464532,2010-11-12,Test,New Zealand,"Rajiv Gandhi International Stadium, Uppal",New Zealand in India Test Series,2,MS Dhoni,14,21,1,0,caught,India,,True,38.07258064516129,66.66666666666666,14
+464533,2010-11-20,Test,New Zealand,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",New Zealand in India Test Series,2,MS Dhoni,98,156,12,1,caught and bowled,India,,True,38.07258064516129,62.82051282051282,98
+474472,2011-07-21,Test,England,Lord's,Pataudi Trophy,2,MS Dhoni,28,103,2,0,caught,India,,True,38.07258064516129,27.184466019417474,28
+474472,2011-07-21,Test,England,Lord's,Pataudi Trophy,4,MS Dhoni,16,49,2,0,caught,India,,True,38.07258064516129,32.6530612244898,16
+474473,2011-07-29,Test,England,Trent Bridge,Pataudi Trophy,2,MS Dhoni,5,9,1,0,caught,India,,True,38.07258064516129,55.55555555555556,5
+474473,2011-07-29,Test,England,Trent Bridge,Pataudi Trophy,4,MS Dhoni,0,1,0,0,lbw,India,,True,38.07258064516129,0.0,0
+474474,2011-08-10,Test,England,Edgbaston,Pataudi Trophy,1,MS Dhoni,77,96,10,3,caught,India,,True,38.07258064516129,80.20833333333334,77
+474474,2011-08-10,Test,England,Edgbaston,Pataudi Trophy,3,MS Dhoni,74,79,13,0,,India,,False,38.07258064516129,93.67088607594937,74
+474475,2011-08-18,Test,England,The Oval,Pataudi Trophy,2,MS Dhoni,17,50,2,0,caught,India,,True,38.07258064516129,34.0,17
+474475,2011-08-18,Test,England,The Oval,Pataudi Trophy,3,MS Dhoni,3,19,0,0,caught,India,,True,38.07258064516129,15.789473684210526,3
+489226,2011-06-20,Test,West Indies,Sabina Park,India in West Indies Test Series,1,MS Dhoni,0,2,0,0,caught,India,,True,38.07258064516129,0.0,0
+489226,2011-06-20,Test,West Indies,Sabina Park,India in West Indies Test Series,3,MS Dhoni,16,16,1,1,caught,India,,True,38.07258064516129,100.0,16
+489227,2011-06-28,Test,West Indies,Kensington Oval,India in West Indies Test Series,1,MS Dhoni,2,13,0,0,caught,India,,True,38.07258064516129,15.384615384615385,2
+489227,2011-06-28,Test,West Indies,Kensington Oval,India in West Indies Test Series,3,MS Dhoni,5,14,0,0,caught,India,,True,38.07258064516129,35.714285714285715,5
+489228,2011-07-06,Test,West Indies,"Windsor Park, Roseau",India in West Indies Test Series,2,MS Dhoni,74,133,4,0,caught,India,,True,38.07258064516129,55.639097744360896,74
+518950,2011-12-26,Test,Australia,Melbourne Cricket Ground,Border-Gavaskar Trophy,2,MS Dhoni,6,8,0,0,caught,India,,True,38.07258064516129,75.0,6
+518950,2011-12-26,Test,Australia,Melbourne Cricket Ground,Border-Gavaskar Trophy,4,MS Dhoni,23,44,0,1,bowled,India,,True,38.07258064516129,52.27272727272727,23
+518951,2012-01-03,Test,Australia,Sydney Cricket Ground,Border-Gavaskar Trophy,1,MS Dhoni,57,77,9,0,,India,,False,38.07258064516129,74.02597402597402,57
+518951,2012-01-03,Test,Australia,Sydney Cricket Ground,Border-Gavaskar Trophy,3,MS Dhoni,2,11,0,0,caught and bowled,India,,True,38.07258064516129,18.181818181818183,2
+518952,2012-01-13,Test,Australia,"WACA, Perth",Border-Gavaskar Trophy,1,MS Dhoni,12,22,2,0,caught,India,,True,38.07258064516129,54.54545454545454,12
+518952,2012-01-13,Test,Australia,"WACA, Perth",Border-Gavaskar Trophy,3,MS Dhoni,2,16,0,0,caught,India,,True,38.07258064516129,12.5,2
+535997,2011-11-06,Test,West Indies,"Feroz Shah Kotla, Delhi",West Indies in India Test Series,2,MS Dhoni,0,4,0,0,bowled,India,,True,38.07258064516129,0.0,0
+535997,2011-11-06,Test,West Indies,"Feroz Shah Kotla, Delhi",West Indies in India Test Series,4,MS Dhoni,0,4,0,0,,India,,False,38.07258064516129,0.0,0
+535998,2011-11-14,Test,West Indies,"Eden Gardens, Kolkata",West Indies in India Test Series,1,MS Dhoni,144,175,10,5,caught,India,,True,38.07258064516129,82.28571428571428,144
+535999,2011-11-22,Test,West Indies,"Wankhede Stadium, Mumbai",West Indies in India Test Series,2,MS Dhoni,8,21,1,0,bowled,India,,True,38.07258064516129,38.095238095238095,8
+535999,2011-11-22,Test,West Indies,"Wankhede Stadium, Mumbai",West Indies in India Test Series,4,MS Dhoni,13,37,1,0,caught,India,,True,38.07258064516129,35.13513513513514,13
+565806,2012-11-15,Test,England,"Sardar Patel Stadium, Motera, Ahmedabad",England in India Test Series,1,MS Dhoni,5,37,0,0,bowled,India,,True,38.07258064516129,13.513513513513514,5
+565807,2012-11-23,Test,England,"Wankhede Stadium, Mumbai",England in India Test Series,1,MS Dhoni,29,64,4,0,caught,India,,True,38.07258064516129,45.3125,29
+565807,2012-11-23,Test,England,"Wankhede Stadium, Mumbai",England in India Test Series,3,MS Dhoni,6,17,0,0,caught,India,,True,38.07258064516129,35.294117647058826,6
+565808,2012-12-05,Test,England,"Eden Gardens, Kolkata",England in India Test Series,1,MS Dhoni,52,114,5,2,caught,India,,True,38.07258064516129,45.614035087719294,52
+565808,2012-12-05,Test,England,"Eden Gardens, Kolkata",England in India Test Series,3,MS Dhoni,0,3,0,0,caught,India,,True,38.07258064516129,0.0,0
+565809,2012-12-13,Test,England,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",England in India Test Series,2,MS Dhoni,99,246,8,1,run out,India,,True,38.07258064516129,40.243902439024396,99
+565817,2012-08-23,Test,New Zealand,"Rajiv Gandhi International Stadium, Uppal",New Zealand in India Test Series,1,MS Dhoni,73,147,6,1,caught,India,,True,38.07258064516129,49.65986394557823,73
+565818,2012-08-31,Test,New Zealand,"M Chinnaswamy Stadium, Bangalore",New Zealand in India Test Series,2,MS Dhoni,62,94,8,2,lbw,India,,True,38.07258064516129,65.95744680851064,62
+565818,2012-08-31,Test,New Zealand,"M Chinnaswamy Stadium, Bangalore",New Zealand in India Test Series,4,MS Dhoni,48,60,3,2,,India,,False,38.07258064516129,80.0,48
+598812,2013-02-22,Test,Australia,MA Chidambaram Stadium,Border-Gavaskar Trophy,2,MS Dhoni,224,265,24,6,caught,India,,True,38.07258064516129,84.52830188679246,224
+598813,2013-03-02,Test,Australia,"Rajiv Gandhi International Stadium, Uppal",Border-Gavaskar Trophy,2,MS Dhoni,44,43,8,0,caught,India,,True,38.07258064516129,102.32558139534885,44
+598814,2013-03-14,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,2,MS Dhoni,4,3,1,0,lbw,India,,True,38.07258064516129,133.33333333333331,4
+598814,2013-03-14,Test,Australia,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Border-Gavaskar Trophy,4,MS Dhoni,18,28,3,0,,India,,False,38.07258064516129,64.28571428571429,18
+598815,2013-03-22,Test,Australia,"Feroz Shah Kotla, Delhi",Border-Gavaskar Trophy,2,MS Dhoni,24,23,2,0,caught,India,,True,38.07258064516129,104.34782608695652,24
+598815,2013-03-22,Test,Australia,"Feroz Shah Kotla, Delhi",Border-Gavaskar Trophy,4,MS Dhoni,12,14,2,0,,India,,False,38.07258064516129,85.71428571428571,12
+648665,2013-12-18,Test,South Africa,"Wanderers Stadium, Johannesburg",India in South Africa Test Series,1,MS Dhoni,19,72,3,0,caught,India,,True,38.07258064516129,26.38888888888889,19
+648665,2013-12-18,Test,South Africa,"Wanderers Stadium, Johannesburg",India in South Africa Test Series,3,MS Dhoni,29,44,3,0,caught,India,,True,38.07258064516129,65.9090909090909,29
+648667,2013-12-26,Test,South Africa,"Kingsmead, Durban",India in South Africa Test Series,1,MS Dhoni,24,40,3,0,caught,India,,True,38.07258064516129,60.0,24
+648667,2013-12-26,Test,South Africa,"Kingsmead, Durban",India in South Africa Test Series,3,MS Dhoni,15,29,2,0,caught,India,,True,38.07258064516129,51.724137931034484,15
+667651,2014-02-06,Test,New Zealand,"Eden Park, Auckland",India in New Zealand Test Series,2,MS Dhoni,10,28,1,0,caught,India,,True,38.07258064516129,35.714285714285715,10
+667651,2014-02-06,Test,New Zealand,"Eden Park, Auckland",India in New Zealand Test Series,4,MS Dhoni,39,41,6,0,bowled,India,,True,38.07258064516129,95.1219512195122,39
+667653,2014-02-14,Test,New Zealand,"Basin Reserve, Wellington",India in New Zealand Test Series,2,MS Dhoni,68,86,9,1,caught,India,,True,38.07258064516129,79.06976744186046,68
+667711,2014-07-09,Test,England,Trent Bridge,Pataudi Trophy,1,MS Dhoni,82,152,7,0,run out,India,,True,38.07258064516129,53.94736842105263,82
+667711,2014-07-09,Test,England,Trent Bridge,Pataudi Trophy,3,MS Dhoni,11,30,2,0,bowled,India,,True,38.07258064516129,36.666666666666664,11
+667713,2014-07-17,Test,England,Lord's,Pataudi Trophy,1,MS Dhoni,1,17,0,0,caught,India,,True,38.07258064516129,5.88235294117647,1
+667713,2014-07-17,Test,England,Lord's,Pataudi Trophy,3,MS Dhoni,19,86,2,0,caught,India,,True,38.07258064516129,22.093023255813954,19
+667715,2014-07-27,Test,England,"The Rose Bowl, Southampton",Pataudi Trophy,2,MS Dhoni,50,113,5,1,caught,India,,True,38.07258064516129,44.24778761061947,50
+667715,2014-07-27,Test,England,"The Rose Bowl, Southampton",Pataudi Trophy,4,MS Dhoni,6,11,1,0,caught,India,,True,38.07258064516129,54.54545454545454,6
+667717,2014-08-07,Test,England,Old Trafford,Pataudi Trophy,1,MS Dhoni,71,133,15,0,caught,India,,True,38.07258064516129,53.383458646616546,71
+667717,2014-08-07,Test,England,Old Trafford,Pataudi Trophy,3,MS Dhoni,27,22,4,0,caught,India,,True,38.07258064516129,122.72727272727273,27
+667719,2014-08-15,Test,England,The Oval,Pataudi Trophy,1,MS Dhoni,82,140,15,1,caught,India,,True,38.07258064516129,58.57142857142858,82
+667719,2014-08-15,Test,England,The Oval,Pataudi Trophy,3,MS Dhoni,0,5,0,0,caught,India,,True,38.07258064516129,0.0,0
+676525,2013-11-06,Test,West Indies,"Eden Gardens, Kolkata",West Indies in India Test Series,2,MS Dhoni,42,63,5,0,caught,India,,True,38.07258064516129,66.66666666666666,42
+676527,2013-11-14,Test,West Indies,"Wankhede Stadium, Mumbai",West Indies in India Test Series,2,MS Dhoni,4,10,0,0,caught,India,,True,38.07258064516129,40.0,4
+754739,2014-12-17,Test,Australia,Brisbane Cricket Ground,Border-Gavaskar Trophy,1,MS Dhoni,33,53,4,0,caught,India,,True,38.07258064516129,62.264150943396224,33
+754739,2014-12-17,Test,Australia,Brisbane Cricket Ground,Border-Gavaskar Trophy,3,MS Dhoni,0,2,0,0,lbw,India,,True,38.07258064516129,0.0,0
+754741,2014-12-26,Test,Australia,Melbourne Cricket Ground,Border-Gavaskar Trophy,2,MS Dhoni,11,23,1,0,caught,India,,True,38.07258064516129,47.82608695652174,11
+754741,2014-12-26,Test,Australia,Melbourne Cricket Ground,Border-Gavaskar Trophy,4,MS Dhoni,24,39,4,0,,India,,False,38.07258064516129,61.53846153846154,24

@@ -1,0 +1,5 @@
+player_name,format_name,matches,innings,runs,highest_score,batting_average,strike_rate,centuries,half_centuries,fours,sixes,not_outs,balls_faced
+MS Dhoni,Test,88,142,4807,224,38.15,59.2,6,32,534,78,16,8120
+MS Dhoni,ODI,292,292,10654,183,50.98,87.32,10,72,818,224,83,12201
+MS Dhoni,T20I,85,85,1617,56,37.6,126.13,0,2,116,52,42,1282
+MS Dhoni,T20 League,242,242,5439,84,38.3,137.45,0,24,375,264,100,3957

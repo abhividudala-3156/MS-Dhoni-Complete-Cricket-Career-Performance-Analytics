@@ -1,0 +1,10 @@
+match_id,match_date,format_name,opponent,venue,competition,innings,player_name,overs,runs_conceded,wickets,economy
+415284,2009-09-30,ODI,India,"Wanderers Stadium, Johannesburg",ICC Champions Trophy,1,MS Dhoni,2.0,14,1,7.0
+566947,2013-06-20,ODI,India,"Sophia Gardens, Cardiff",ICC Champions Trophy,1,MS Dhoni,4.0,17,0,4.25
+233797,2006-01-21,Test,India,"Iqbal Stadium, Faisalabad",India tour of Pakistan,3,MS Dhoni,1.0,13,0,13.0
+361051,2008-12-19,Test,India,"Punjab Cricket Association Stadium, Mohali, Chandigarh",England in India Test Series,4,MS Dhoni,1.0,1,0,1.0
+464531,2010-11-04,Test,India,"Sardar Patel Stadium, Motera, Ahmedabad",New Zealand in India Test Series,4,MS Dhoni,1.0,5,0,5.0
+474472,2011-07-21,Test,India,Lord's,Pataudi Trophy,1,MS Dhoni,8.0,23,0,2.875
+474472,2011-07-21,Test,India,Lord's,Pataudi Trophy,3,MS Dhoni,2.0,16,0,8.0
+648665,2013-12-18,Test,India,"Wanderers Stadium, Johannesburg",India in South Africa Test Series,4,MS Dhoni,2.0,4,0,2.0
+667653,2014-02-14,Test,India,"Basin Reserve, Wellington",India in New Zealand Test Series,3,MS Dhoni,1.0,5,0,5.0
